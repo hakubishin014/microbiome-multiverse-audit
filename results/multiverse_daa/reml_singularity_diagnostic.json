@@ -1,0 +1,188 @@
+{
+  "source_file": "daa_all_results.tsv.gz",
+  "lme4_version": "2.0.6",
+  "total_fits": 160,
+  "total_singular": 154,
+  "total_singular_pct": 96.25,
+  "total_sw_non_normal_pct": 99.38,
+  "native_lfc_and_neg_log10_p": {
+    "total_fits": 160,
+    "total_singular": 154,
+    "total_singular_pct": 96.25,
+    "total_opt_warnings": 159,
+    "total_sw_non_normal": 159,
+    "total_sw_non_normal_pct": 99.38,
+    "by_cohort_metric": {
+      "PRJEB34168__lfc": {
+        "bioproject": "PRJEB34168",
+        "metric": "lfc",
+        "n_fits": 40,
+        "n_singular": 38,
+        "singular_pct": 95,
+        "n_opt_warnings": 39,
+        "n_sw_non_normal": 39,
+        "sw_non_normal_pct": 97.5,
+        "median_sw_W": 0.9624,
+        "boundary_zero_counts": {
+          "daa_method": 0,
+          "metadata_condition": 1,
+          "reference_db": 9,
+          "denoiser": 1,
+          "qc_profile": 2,
+          "env_tag": 20,
+          "prevalence": 20
+        }
+      },
+      "PRJEB34168__neg_log10_p": {
+        "bioproject": "PRJEB34168",
+        "metric": "neg_log10_p",
+        "n_fits": 40,
+        "n_singular": 40,
+        "singular_pct": 100,
+        "n_opt_warnings": 40,
+        "n_sw_non_normal": 40,
+        "sw_non_normal_pct": 100,
+        "median_sw_W": 0.9121,
+        "boundary_zero_counts": {
+          "daa_method": 0,
+          "metadata_condition": 2,
+          "reference_db": 9,
+          "denoiser": 2,
+          "qc_profile": 8,
+          "env_tag": 28,
+          "prevalence": 25
+        }
+      },
+      "PRJNA642975__lfc": {
+        "bioproject": "PRJNA642975",
+        "metric": "lfc",
+        "n_fits": 40,
+        "n_singular": 38,
+        "singular_pct": 95,
+        "n_opt_warnings": 40,
+        "n_sw_non_normal": 40,
+        "sw_non_normal_pct": 100,
+        "median_sw_W": 0.9826,
+        "boundary_zero_counts": {
+          "daa_method": 0,
+          "metadata_condition": 0,
+          "reference_db": 13,
+          "denoiser": 1,
+          "qc_profile": 17,
+          "env_tag": 25,
+          "prevalence": 6
+        }
+      },
+      "PRJNA642975__neg_log10_p": {
+        "bioproject": "PRJNA642975",
+        "metric": "neg_log10_p",
+        "n_fits": 40,
+        "n_singular": 38,
+        "singular_pct": 95,
+        "n_opt_warnings": 40,
+        "n_sw_non_normal": 40,
+        "sw_non_normal_pct": 100,
+        "median_sw_W": 0.9462,
+        "boundary_zero_counts": {
+          "daa_method": 0,
+          "metadata_condition": 0,
+          "reference_db": 13,
+          "denoiser": 3,
+          "qc_profile": 11,
+          "env_tag": 20,
+          "prevalence": 6
+        }
+      }
+    }
+  },
+  "z_lfc_and_neg_log10_p": {
+    "total_fits": 160,
+    "total_singular": 155,
+    "total_singular_pct": 96.88,
+    "total_opt_warnings": 158,
+    "total_sw_non_normal": 159,
+    "total_sw_non_normal_pct": 99.38,
+    "by_cohort_metric": {
+      "PRJEB34168__z_lfc": {
+        "bioproject": "PRJEB34168",
+        "metric": "z_lfc",
+        "n_fits": 40,
+        "n_singular": 37,
+        "singular_pct": 92.5,
+        "n_opt_warnings": 38,
+        "n_sw_non_normal": 39,
+        "sw_non_normal_pct": 97.5,
+        "median_sw_W": 0.9715,
+        "boundary_zero_counts": {
+          "daa_method": 0,
+          "metadata_condition": 1,
+          "reference_db": 1,
+          "denoiser": 1,
+          "qc_profile": 5,
+          "env_tag": 24,
+          "prevalence": 12
+        }
+      },
+      "PRJEB34168__neg_log10_p": {
+        "bioproject": "PRJEB34168",
+        "metric": "neg_log10_p",
+        "n_fits": 40,
+        "n_singular": 40,
+        "singular_pct": 100,
+        "n_opt_warnings": 40,
+        "n_sw_non_normal": 40,
+        "sw_non_normal_pct": 100,
+        "median_sw_W": 0.9121,
+        "boundary_zero_counts": {
+          "daa_method": 0,
+          "metadata_condition": 2,
+          "reference_db": 9,
+          "denoiser": 2,
+          "qc_profile": 8,
+          "env_tag": 28,
+          "prevalence": 25
+        }
+      },
+      "PRJNA642975__z_lfc": {
+        "bioproject": "PRJNA642975",
+        "metric": "z_lfc",
+        "n_fits": 40,
+        "n_singular": 40,
+        "singular_pct": 100,
+        "n_opt_warnings": 40,
+        "n_sw_non_normal": 40,
+        "sw_non_normal_pct": 100,
+        "median_sw_W": 0.959,
+        "boundary_zero_counts": {
+          "daa_method": 0,
+          "metadata_condition": 0,
+          "reference_db": 7,
+          "denoiser": 1,
+          "qc_profile": 24,
+          "env_tag": 31,
+          "prevalence": 8
+        }
+      },
+      "PRJNA642975__neg_log10_p": {
+        "bioproject": "PRJNA642975",
+        "metric": "neg_log10_p",
+        "n_fits": 40,
+        "n_singular": 38,
+        "singular_pct": 95,
+        "n_opt_warnings": 40,
+        "n_sw_non_normal": 40,
+        "sw_non_normal_pct": 100,
+        "median_sw_W": 0.9462,
+        "boundary_zero_counts": {
+          "daa_method": 0,
+          "metadata_condition": 0,
+          "reference_db": 13,
+          "denoiser": 3,
+          "qc_profile": 11,
+          "env_tag": 20,
+          "prevalence": 6
+        }
+      }
+    }
+  }
+}

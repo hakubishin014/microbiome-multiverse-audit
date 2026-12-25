@@ -1,0 +1,17 @@
+axis,era,group,n_samples,n_bioprojects,sample_mixs12_valid_pct,bioproject_weighted_mixs12_pct,shared8_universal_pct,host_sex_valid_pct,host_status_or_disease_valid_pct
+first_public_era,2014-2017_MIxS1-4,human,351,16,58.12,52.08,74.64,8.83,0.0
+first_public_era,2014-2017_MIxS1-4,environmental,408,23,60.76,57.17,90.29,0.0,0.0
+first_public_era,2018-2021_MIxS5,human,2638,99,59.01,57.25,74.18,9.63,0.0
+first_public_era,2018-2021_MIxS5,environmental,1223,112,63.59,61.24,95.28,0.0,0.0
+first_public_era,2022-2026_MIxS6,human,2997,102,50.91,57.85,63.16,5.64,0.0
+first_public_era,2022-2026_MIxS6,environmental,1166,64,57.8,55.64,85.93,0.0,0.0
+collection_year_era,<=2011_pre_MIxS1,human,242,5,53.51,60.0,67.77,0.0,0.0
+collection_year_era,<=2011_pre_MIxS1,environmental,180,4,65.19,58.33,97.78,0.0,0.0
+collection_year_era,2012-2017_MIxS1-4,human,2691,93,55.24,59.86,69.17,6.21,0.0
+collection_year_era,2012-2017_MIxS1-4,environmental,1628,126,63.06,60.14,93.83,0.0,0.0
+collection_year_era,2018-2021_MIxS5,human,2050,107,58.82,60.33,73.74,12.68,0.0
+collection_year_era,2018-2021_MIxS5,environmental,675,56,63.1,61.36,94.5,0.0,0.0
+collection_year_era,2022-2026_MIxS6,human,117,9,55.84,52.78,71.26,0.0,0.0
+collection_year_era,2022-2026_MIxS6,environmental,165,11,51.41,51.52,76.89,0.0,0.0
+collection_year_era,missing_date,human,886,31,45.06,38.71,55.43,3.05,0.0
+collection_year_era,missing_date,environmental,149,17,30.09,38.07,45.14,0.0,0.0

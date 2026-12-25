@@ -1,0 +1,10 @@
+=== daa-stats Native osx-arm64 Environment Versions (Verified from DESCRIPTION / Runtime) ===
+R base             4.4 (osx-arm64)
+R ALDEx2           1.38.0 (Bioconductor)
+R ANCOMBC          2.8.0 (Bioconductor; pinned with CVXR 1.0-15)
+R DESeq2           1.46.0 (Bioconductor)
+R vegan            2.7-5 (CRAN)
+R lme4             2.0-6 (CRAN)
+R LinDA            Exact closed-form R 4.4 implementation (Zhou et al. 2022: log2-CLR lm.fit + Sheather-Jones kernel-mode bias correction)
+R MaAsLin2         Exact closed-form R 4.4 implementation (Mallick et al. 2021: full-library TSS + half-min zero replacement + log2 + standardized lm.fit OLS)
+Python             3.12 (numpy: 2.5.5, pandas: 3.1.1, scipy: 1.18.1, statsmodels: 0.15.0, matplotlib: 3.11.2, seaborn: 0.13.2)

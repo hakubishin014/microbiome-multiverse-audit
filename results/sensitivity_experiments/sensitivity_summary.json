@@ -1,0 +1,799 @@
+{
+  "permanova": {
+    "PRJEB34168_CC_adjusted": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 2.6,
+        "sd_r2_pct": 0.29,
+        "median_p": 0.052,
+        "sig_pct": 41.7
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 2.53,
+        "sd_r2_pct": 0.26,
+        "median_p": 0.1715,
+        "sig_pct": 0.0
+      }
+    },
+    "PRJEB34168_CC_unadjusted": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 4.18,
+        "sd_r2_pct": 0.48,
+        "median_p": 0.003,
+        "sig_pct": 100.0
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 5.19,
+        "sd_r2_pct": 0.53,
+        "median_p": 0.011,
+        "sig_pct": 100.0
+      }
+    },
+    "PRJNA642975_250bp_age_sex": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 4.4,
+        "sd_r2_pct": 0.61,
+        "median_p": 0.003,
+        "sig_pct": 100.0
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 4.07,
+        "sd_r2_pct": 0.4,
+        "median_p": 0.049,
+        "sig_pct": 54.2
+      }
+    },
+    "PRJNA642975_250bp_unadjusted": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 4.5,
+        "sd_r2_pct": 0.57,
+        "median_p": 0.003,
+        "sig_pct": 100.0
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 4.23,
+        "sd_r2_pct": 0.5,
+        "median_p": 0.042,
+        "sig_pct": 58.3
+      }
+    },
+    "PRJNA642975_ASD_2019_batch": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 37.39,
+        "sd_r2_pct": 2.38,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 24.08,
+        "sd_r2_pct": 0.89,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      }
+    },
+    "PRJNA642975_ASD_batch_age_sex": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 13.93,
+        "sd_r2_pct": 2.37,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 8.38,
+        "sd_r2_pct": 1.48,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      }
+    },
+    "PRJNA642975_ASD_batch_unadjusted": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 14.31,
+        "sd_r2_pct": 2.43,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 8.47,
+        "sd_r2_pct": 1.56,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      }
+    },
+    "PRJNA642975_ASD_batch_year_adj": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 7.63,
+        "sd_r2_pct": 1.63,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 9.31,
+        "sd_r2_pct": 0.43,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      }
+    },
+    "PRJNA642975_ASD_short_year": {
+      "aitchison": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 16.05,
+        "sd_r2_pct": 3.43,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      },
+      "bray_curtis": {
+        "n_pipelines": 24,
+        "mean_r2_pct": 16.96,
+        "sd_r2_pct": 0.93,
+        "median_p": 0.001,
+        "sig_pct": 100.0
+      }
+    }
+  },
+  "benchmark_genera_prev10": [
+    {
+      "experiment_id": "PRJEB34168_CC_adjusted",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": 0.483,
+      "iqr_lfc": 0.211
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_adjusted",
+      "genus": "Coprococcus",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -1.804,
+      "iqr_lfc": 1.007
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_adjusted",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.198,
+      "iqr_lfc": 0.453
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_adjusted",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 115,
+      "n_sig": 23,
+      "sig_pct": 20.0,
+      "n_sig_pos": 4,
+      "n_sig_neg": 19,
+      "median_lfc": -4.834,
+      "iqr_lfc": 3.112
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_adjusted",
+      "genus": "Unclassified_f__Ruminococcaceae",
+      "n_specs_prev10": 105,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.221,
+      "iqr_lfc": 0.879
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_unadjusted",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 5,
+      "sig_pct": 4.17,
+      "n_sig_pos": 5,
+      "n_sig_neg": 0,
+      "median_lfc": 0.818,
+      "iqr_lfc": 0.395
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_unadjusted",
+      "genus": "Coprococcus",
+      "n_specs_prev10": 120,
+      "n_sig": 19,
+      "sig_pct": 15.83,
+      "n_sig_pos": 0,
+      "n_sig_neg": 19,
+      "median_lfc": -1.845,
+      "iqr_lfc": 1.395
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_unadjusted",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.734,
+      "iqr_lfc": 0.882
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_unadjusted",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 115,
+      "n_sig": 28,
+      "sig_pct": 24.35,
+      "n_sig_pos": 0,
+      "n_sig_neg": 28,
+      "median_lfc": -3.724,
+      "iqr_lfc": 3.603
+    },
+    {
+      "experiment_id": "PRJEB34168_CC_unadjusted",
+      "genus": "Unclassified_f__Ruminococcaceae",
+      "n_specs_prev10": 105,
+      "n_sig": 6,
+      "sig_pct": 5.71,
+      "n_sig_pos": 0,
+      "n_sig_neg": 6,
+      "median_lfc": -0.78,
+      "iqr_lfc": 1.072
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_age_sex",
+      "genus": "Acinetobacter",
+      "n_specs_prev10": 40,
+      "n_sig": 16,
+      "sig_pct": 40.0,
+      "n_sig_pos": 16,
+      "n_sig_neg": 0,
+      "median_lfc": 1.435,
+      "iqr_lfc": 0.893
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_age_sex",
+      "genus": "Akkermansia",
+      "n_specs_prev10": 120,
+      "n_sig": 39,
+      "sig_pct": 32.5,
+      "n_sig_pos": 0,
+      "n_sig_neg": 39,
+      "median_lfc": -2.354,
+      "iqr_lfc": 1.089
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_age_sex",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.36,
+      "iqr_lfc": 0.392
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_age_sex",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.108,
+      "iqr_lfc": 0.123
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_age_sex",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 120,
+      "n_sig": 11,
+      "sig_pct": 9.17,
+      "n_sig_pos": 0,
+      "n_sig_neg": 11,
+      "median_lfc": -1.657,
+      "iqr_lfc": 0.961
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_age_sex",
+      "genus": "Prevotella",
+      "n_specs_prev10": 100,
+      "n_sig": 21,
+      "sig_pct": 21.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 21,
+      "median_lfc": -1.86,
+      "iqr_lfc": 0.713
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_age_sex",
+      "genus": "Unclassified_f__Lachnospiraceae",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.389,
+      "iqr_lfc": 0.512
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_unadjusted",
+      "genus": "Acinetobacter",
+      "n_specs_prev10": 40,
+      "n_sig": 14,
+      "sig_pct": 35.0,
+      "n_sig_pos": 14,
+      "n_sig_neg": 0,
+      "median_lfc": 1.341,
+      "iqr_lfc": 0.665
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_unadjusted",
+      "genus": "Akkermansia",
+      "n_specs_prev10": 120,
+      "n_sig": 7,
+      "sig_pct": 5.83,
+      "n_sig_pos": 0,
+      "n_sig_neg": 7,
+      "median_lfc": -2.021,
+      "iqr_lfc": 0.857
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_unadjusted",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.363,
+      "iqr_lfc": 0.368
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_unadjusted",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.213,
+      "iqr_lfc": 0.156
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_unadjusted",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 120,
+      "n_sig": 13,
+      "sig_pct": 10.83,
+      "n_sig_pos": 0,
+      "n_sig_neg": 13,
+      "median_lfc": -1.724,
+      "iqr_lfc": 0.844
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_unadjusted",
+      "genus": "Prevotella",
+      "n_specs_prev10": 100,
+      "n_sig": 20,
+      "sig_pct": 20.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 20,
+      "median_lfc": -1.946,
+      "iqr_lfc": 0.673
+    },
+    {
+      "experiment_id": "PRJNA642975_250bp_unadjusted",
+      "genus": "Unclassified_f__Lachnospiraceae",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": -0.324,
+      "iqr_lfc": 0.465
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_2019_batch",
+      "genus": "Acinetobacter",
+      "n_specs_prev10": 120,
+      "n_sig": 110,
+      "sig_pct": 91.67,
+      "n_sig_pos": 110,
+      "n_sig_neg": 0,
+      "median_lfc": 4.095,
+      "iqr_lfc": 1.364
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_2019_batch",
+      "genus": "Akkermansia",
+      "n_specs_prev10": 120,
+      "n_sig": 6,
+      "sig_pct": 5.0,
+      "n_sig_pos": 6,
+      "n_sig_neg": 0,
+      "median_lfc": 1.485,
+      "iqr_lfc": 1.224
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_2019_batch",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 94,
+      "sig_pct": 78.33,
+      "n_sig_pos": 0,
+      "n_sig_neg": 94,
+      "median_lfc": -2.958,
+      "iqr_lfc": 0.983
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_2019_batch",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 7,
+      "sig_pct": 5.83,
+      "n_sig_pos": 0,
+      "n_sig_neg": 7,
+      "median_lfc": -1.14,
+      "iqr_lfc": 1.186
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_2019_batch",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 105,
+      "n_sig": 46,
+      "sig_pct": 43.81,
+      "n_sig_pos": 42,
+      "n_sig_neg": 4,
+      "median_lfc": 1.536,
+      "iqr_lfc": 4.739
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_2019_batch",
+      "genus": "Prevotella",
+      "n_specs_prev10": 100,
+      "n_sig": 1,
+      "sig_pct": 1.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 1,
+      "median_lfc": 0.5,
+      "iqr_lfc": 1.339
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_2019_batch",
+      "genus": "Unclassified_f__Lachnospiraceae",
+      "n_specs_prev10": 120,
+      "n_sig": 19,
+      "sig_pct": 15.83,
+      "n_sig_pos": 4,
+      "n_sig_neg": 15,
+      "median_lfc": -0.825,
+      "iqr_lfc": 1.671
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_age_sex",
+      "genus": "Acinetobacter",
+      "n_specs_prev10": 120,
+      "n_sig": 105,
+      "sig_pct": 87.5,
+      "n_sig_pos": 105,
+      "n_sig_neg": 0,
+      "median_lfc": 3.875,
+      "iqr_lfc": 0.838
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_age_sex",
+      "genus": "Akkermansia",
+      "n_specs_prev10": 96,
+      "n_sig": 72,
+      "sig_pct": 75.0,
+      "n_sig_pos": 72,
+      "n_sig_neg": 0,
+      "median_lfc": 3.845,
+      "iqr_lfc": 0.944
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_age_sex",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 11,
+      "sig_pct": 9.17,
+      "n_sig_pos": 0,
+      "n_sig_neg": 11,
+      "median_lfc": -0.773,
+      "iqr_lfc": 0.928
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_age_sex",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 33,
+      "sig_pct": 27.5,
+      "n_sig_pos": 0,
+      "n_sig_neg": 33,
+      "median_lfc": -0.987,
+      "iqr_lfc": 0.85
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_age_sex",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 112,
+      "n_sig": 47,
+      "sig_pct": 41.96,
+      "n_sig_pos": 47,
+      "n_sig_neg": 0,
+      "median_lfc": 1.103,
+      "iqr_lfc": 4.141
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_age_sex",
+      "genus": "Prevotella",
+      "n_specs_prev10": 98,
+      "n_sig": 64,
+      "sig_pct": 65.31,
+      "n_sig_pos": 64,
+      "n_sig_neg": 0,
+      "median_lfc": 3.297,
+      "iqr_lfc": 1.283
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_age_sex",
+      "genus": "Unclassified_f__Lachnospiraceae",
+      "n_specs_prev10": 120,
+      "n_sig": 51,
+      "sig_pct": 42.5,
+      "n_sig_pos": 16,
+      "n_sig_neg": 35,
+      "median_lfc": -0.821,
+      "iqr_lfc": 2.397
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_unadjusted",
+      "genus": "Acinetobacter",
+      "n_specs_prev10": 120,
+      "n_sig": 107,
+      "sig_pct": 89.17,
+      "n_sig_pos": 107,
+      "n_sig_neg": 0,
+      "median_lfc": 3.922,
+      "iqr_lfc": 0.945
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_unadjusted",
+      "genus": "Akkermansia",
+      "n_specs_prev10": 120,
+      "n_sig": 96,
+      "sig_pct": 80.0,
+      "n_sig_pos": 96,
+      "n_sig_neg": 0,
+      "median_lfc": 4.037,
+      "iqr_lfc": 1.219
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_unadjusted",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 11,
+      "sig_pct": 9.17,
+      "n_sig_pos": 0,
+      "n_sig_neg": 11,
+      "median_lfc": -0.929,
+      "iqr_lfc": 0.971
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_unadjusted",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 35,
+      "sig_pct": 29.17,
+      "n_sig_pos": 0,
+      "n_sig_neg": 35,
+      "median_lfc": -1.043,
+      "iqr_lfc": 0.863
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_unadjusted",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 120,
+      "n_sig": 55,
+      "sig_pct": 45.83,
+      "n_sig_pos": 55,
+      "n_sig_neg": 0,
+      "median_lfc": 1.278,
+      "iqr_lfc": 4.064
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_unadjusted",
+      "genus": "Prevotella",
+      "n_specs_prev10": 100,
+      "n_sig": 63,
+      "sig_pct": 63.0,
+      "n_sig_pos": 63,
+      "n_sig_neg": 0,
+      "median_lfc": 3.126,
+      "iqr_lfc": 1.256
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_unadjusted",
+      "genus": "Unclassified_f__Lachnospiraceae",
+      "n_specs_prev10": 120,
+      "n_sig": 52,
+      "sig_pct": 43.33,
+      "n_sig_pos": 16,
+      "n_sig_neg": 36,
+      "median_lfc": -0.792,
+      "iqr_lfc": 2.624
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_year_adj",
+      "genus": "Acinetobacter",
+      "n_specs_prev10": 120,
+      "n_sig": 101,
+      "sig_pct": 84.17,
+      "n_sig_pos": 101,
+      "n_sig_neg": 0,
+      "median_lfc": 4.174,
+      "iqr_lfc": 1.422
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_year_adj",
+      "genus": "Akkermansia",
+      "n_specs_prev10": 96,
+      "n_sig": 15,
+      "sig_pct": 15.62,
+      "n_sig_pos": 15,
+      "n_sig_neg": 0,
+      "median_lfc": 1.029,
+      "iqr_lfc": 0.904
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_year_adj",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 119,
+      "sig_pct": 99.17,
+      "n_sig_pos": 0,
+      "n_sig_neg": 119,
+      "median_lfc": -3.134,
+      "iqr_lfc": 1.033
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_year_adj",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 8,
+      "sig_pct": 6.67,
+      "n_sig_pos": 0,
+      "n_sig_neg": 8,
+      "median_lfc": -1.147,
+      "iqr_lfc": 0.599
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_year_adj",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 112,
+      "n_sig": 45,
+      "sig_pct": 40.18,
+      "n_sig_pos": 45,
+      "n_sig_neg": 0,
+      "median_lfc": 0.332,
+      "iqr_lfc": 5.02
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_year_adj",
+      "genus": "Prevotella",
+      "n_specs_prev10": 98,
+      "n_sig": 16,
+      "sig_pct": 16.33,
+      "n_sig_pos": 16,
+      "n_sig_neg": 0,
+      "median_lfc": 0.972,
+      "iqr_lfc": 1.809
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_batch_year_adj",
+      "genus": "Unclassified_f__Lachnospiraceae",
+      "n_specs_prev10": 120,
+      "n_sig": 20,
+      "sig_pct": 16.67,
+      "n_sig_pos": 6,
+      "n_sig_neg": 14,
+      "median_lfc": -0.925,
+      "iqr_lfc": 1.563
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_short_year",
+      "genus": "Acinetobacter",
+      "n_specs_prev10": 120,
+      "n_sig": 6,
+      "sig_pct": 5.0,
+      "n_sig_pos": 5,
+      "n_sig_neg": 1,
+      "median_lfc": 0.1,
+      "iqr_lfc": 1.173
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_short_year",
+      "genus": "Akkermansia",
+      "n_specs_prev10": 120,
+      "n_sig": 96,
+      "sig_pct": 80.0,
+      "n_sig_pos": 96,
+      "n_sig_neg": 0,
+      "median_lfc": 3.573,
+      "iqr_lfc": 1.255
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_short_year",
+      "genus": "Bacteroides",
+      "n_specs_prev10": 120,
+      "n_sig": 106,
+      "sig_pct": 88.33,
+      "n_sig_pos": 106,
+      "n_sig_neg": 0,
+      "median_lfc": 2.645,
+      "iqr_lfc": 0.972
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_short_year",
+      "genus": "Faecalibacterium",
+      "n_specs_prev10": 120,
+      "n_sig": 0,
+      "sig_pct": 0.0,
+      "n_sig_pos": 0,
+      "n_sig_neg": 0,
+      "median_lfc": 0.119,
+      "iqr_lfc": 0.948
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_short_year",
+      "genus": "Paraprevotella",
+      "n_specs_prev10": 117,
+      "n_sig": 21,
+      "sig_pct": 17.95,
+      "n_sig_pos": 15,
+      "n_sig_neg": 6,
+      "median_lfc": 0.266,
+      "iqr_lfc": 1.921
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_short_year",
+      "genus": "Prevotella",
+      "n_specs_prev10": 100,
+      "n_sig": 60,
+      "sig_pct": 60.0,
+      "n_sig_pos": 60,
+      "n_sig_neg": 0,
+      "median_lfc": 2.751,
+      "iqr_lfc": 1.856
+    },
+    {
+      "experiment_id": "PRJNA642975_ASD_short_year",
+      "genus": "Unclassified_f__Lachnospiraceae",
+      "n_specs_prev10": 120,
+      "n_sig": 6,
+      "sig_pct": 5.0,
+      "n_sig_pos": 6,
+      "n_sig_neg": 0,
+      "median_lfc": 0.404,
+      "iqr_lfc": 1.017
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+concept,non_missing_count,unique_variants,shannon_entropy_bits
+host_sex,454,2,0.998
+host_body_site,248,40,4.4614
+disease,0,0,0.0
+host_status,0,0,0.0
+country,7490,339,5.3571
+environment_biome,4131,141,5.3003
+environment_material,6588,150,4.4848
+collection_date_format,7748,5,1.5427

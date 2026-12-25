@@ -1,0 +1,9 @@
+{
+  "n_unit_jobs": 144,
+  "n_daa_specifications": 1440,
+  "n_converged_specifications": 1440,
+  "total_daa_taxon_rows": 471990,
+  "total_permanova_rows": 1440,
+  "daa_output": "results/multiverse_daa/daa_all_results.tsv.gz",
+  "permanova_output": "results/multiverse_daa/permanova_all_results.csv"
+}

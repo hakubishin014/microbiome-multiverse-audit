@@ -1,0 +1,881 @@
+{
+  "total_samples": 8783,
+  "total_bioprojects": 407,
+  "cohort_breakdown": {
+    "aquatic": 1313,
+    "human_gut": 4500,
+    "human_non_gut": 1486,
+    "soil": 1484
+  },
+  "mixs_12_compliance": {
+    "collection_date": {
+      "valid_count": 7748,
+      "valid_pct": 88.22,
+      "pseudo_missing_count": 337,
+      "pseudo_missing_pct": 3.84,
+      "absent_count": 698,
+      "absent_pct": 7.95
+    },
+    "geo_loc_name": {
+      "valid_count": 7490,
+      "valid_pct": 85.28,
+      "pseudo_missing_count": 960,
+      "pseudo_missing_pct": 10.93,
+      "absent_count": 333,
+      "absent_pct": 3.79
+    },
+    "lat_lon": {
+      "valid_count": 5166,
+      "valid_pct": 58.82,
+      "pseudo_missing_count": 0,
+      "pseudo_missing_pct": 0.0,
+      "absent_count": 3617,
+      "absent_pct": 41.18
+    },
+    "env_broad_scale": {
+      "valid_count": 4131,
+      "valid_pct": 47.03,
+      "pseudo_missing_count": 568,
+      "pseudo_missing_pct": 6.47,
+      "absent_count": 4084,
+      "absent_pct": 46.5
+    },
+    "env_local_scale": {
+      "valid_count": 4487,
+      "valid_pct": 51.09,
+      "pseudo_missing_count": 532,
+      "pseudo_missing_pct": 6.06,
+      "absent_count": 3764,
+      "absent_pct": 42.86
+    },
+    "env_medium": {
+      "valid_count": 6588,
+      "valid_pct": 75.01,
+      "pseudo_missing_count": 244,
+      "pseudo_missing_pct": 2.78,
+      "absent_count": 1951,
+      "absent_pct": 22.21
+    },
+    "host": {
+      "valid_count": 5954,
+      "valid_pct": 67.79,
+      "pseudo_missing_count": 92,
+      "pseudo_missing_pct": 1.05,
+      "absent_count": 2737,
+      "absent_pct": 31.16
+    },
+    "host_sex": {
+      "valid_count": 454,
+      "valid_pct": 5.17,
+      "pseudo_missing_count": 0,
+      "pseudo_missing_pct": 0.0,
+      "absent_count": 8329,
+      "absent_pct": 94.83
+    },
+    "host_body_site": {
+      "valid_count": 248,
+      "valid_pct": 2.82,
+      "pseudo_missing_count": 0,
+      "pseudo_missing_pct": 0.0,
+      "absent_count": 8535,
+      "absent_pct": 97.18
+    },
+    "host_status_or_disease": {
+      "valid_count": 0,
+      "valid_pct": 0.0,
+      "pseudo_missing_count": 0,
+      "pseudo_missing_pct": 0.0,
+      "absent_count": 8783,
+      "absent_pct": 100.0
+    },
+    "instrument_platform": {
+      "valid_count": 8783,
+      "valid_pct": 100.0,
+      "pseudo_missing_count": 0,
+      "pseudo_missing_pct": 0.0,
+      "absent_count": 0,
+      "absent_pct": 0.0
+    },
+    "library_strategy": {
+      "valid_count": 8783,
+      "valid_pct": 100.0,
+      "pseudo_missing_count": 0,
+      "pseudo_missing_pct": 0.0,
+      "absent_count": 0,
+      "absent_pct": 0.0
+    },
+    "mean_valid_pct": 56.77
+  },
+  "mixs_12_by_cohort": {
+    "aquatic": {
+      "collection_date": {
+        "valid_count": 1274,
+        "valid_pct": 97.03,
+        "pseudo_missing_count": 3,
+        "pseudo_missing_pct": 0.23,
+        "absent_count": 36,
+        "absent_pct": 2.74
+      },
+      "geo_loc_name": {
+        "valid_count": 1189,
+        "valid_pct": 90.56,
+        "pseudo_missing_count": 52,
+        "pseudo_missing_pct": 3.96,
+        "absent_count": 72,
+        "absent_pct": 5.48
+      },
+      "lat_lon": {
+        "valid_count": 1138,
+        "valid_pct": 86.67,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 175,
+        "absent_pct": 13.33
+      },
+      "env_broad_scale": {
+        "valid_count": 1106,
+        "valid_pct": 84.23,
+        "pseudo_missing_count": 4,
+        "pseudo_missing_pct": 0.3,
+        "absent_count": 203,
+        "absent_pct": 15.46
+      },
+      "env_local_scale": {
+        "valid_count": 1103,
+        "valid_pct": 84.01,
+        "pseudo_missing_count": 6,
+        "pseudo_missing_pct": 0.46,
+        "absent_count": 204,
+        "absent_pct": 15.54
+      },
+      "env_medium": {
+        "valid_count": 1131,
+        "valid_pct": 86.14,
+        "pseudo_missing_count": 3,
+        "pseudo_missing_pct": 0.23,
+        "absent_count": 179,
+        "absent_pct": 13.63
+      },
+      "host": {
+        "valid_count": 99,
+        "valid_pct": 7.54,
+        "pseudo_missing_count": 34,
+        "pseudo_missing_pct": 2.59,
+        "absent_count": 1180,
+        "absent_pct": 89.87
+      },
+      "host_sex": {
+        "valid_count": 0,
+        "valid_pct": 0.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1313,
+        "absent_pct": 100.0
+      },
+      "host_body_site": {
+        "valid_count": 0,
+        "valid_pct": 0.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1313,
+        "absent_pct": 100.0
+      },
+      "host_status_or_disease": {
+        "valid_count": 0,
+        "valid_pct": 0.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1313,
+        "absent_pct": 100.0
+      },
+      "instrument_platform": {
+        "valid_count": 1313,
+        "valid_pct": 100.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 0,
+        "absent_pct": 0.0
+      },
+      "library_strategy": {
+        "valid_count": 1313,
+        "valid_pct": 100.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 0,
+        "absent_pct": 0.0
+      },
+      "mean_valid_pct": 61.35
+    },
+    "human_gut": {
+      "collection_date": {
+        "valid_count": 3954,
+        "valid_pct": 87.87,
+        "pseudo_missing_count": 205,
+        "pseudo_missing_pct": 4.56,
+        "absent_count": 341,
+        "absent_pct": 7.58
+      },
+      "geo_loc_name": {
+        "valid_count": 3643,
+        "valid_pct": 80.96,
+        "pseudo_missing_count": 773,
+        "pseudo_missing_pct": 17.18,
+        "absent_count": 84,
+        "absent_pct": 1.87
+      },
+      "lat_lon": {
+        "valid_count": 1960,
+        "valid_pct": 43.56,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 2540,
+        "absent_pct": 56.44
+      },
+      "env_broad_scale": {
+        "valid_count": 1467,
+        "valid_pct": 32.6,
+        "pseudo_missing_count": 410,
+        "pseudo_missing_pct": 9.11,
+        "absent_count": 2623,
+        "absent_pct": 58.29
+      },
+      "env_local_scale": {
+        "valid_count": 1629,
+        "valid_pct": 36.2,
+        "pseudo_missing_count": 410,
+        "pseudo_missing_pct": 9.11,
+        "absent_count": 2461,
+        "absent_pct": 54.69
+      },
+      "env_medium": {
+        "valid_count": 3143,
+        "valid_pct": 69.84,
+        "pseudo_missing_count": 221,
+        "pseudo_missing_pct": 4.91,
+        "absent_count": 1136,
+        "absent_pct": 25.24
+      },
+      "host": {
+        "valid_count": 4408,
+        "valid_pct": 97.96,
+        "pseudo_missing_count": 58,
+        "pseudo_missing_pct": 1.29,
+        "absent_count": 34,
+        "absent_pct": 0.76
+      },
+      "host_sex": {
+        "valid_count": 353,
+        "valid_pct": 7.84,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 4147,
+        "absent_pct": 92.16
+      },
+      "host_body_site": {
+        "valid_count": 104,
+        "valid_pct": 2.31,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 4396,
+        "absent_pct": 97.69
+      },
+      "host_status_or_disease": {
+        "valid_count": 0,
+        "valid_pct": 0.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 4500,
+        "absent_pct": 100.0
+      },
+      "instrument_platform": {
+        "valid_count": 4500,
+        "valid_pct": 100.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 0,
+        "absent_pct": 0.0
+      },
+      "library_strategy": {
+        "valid_count": 4500,
+        "valid_pct": 100.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 0,
+        "absent_pct": 0.0
+      },
+      "mean_valid_pct": 54.93
+    },
+    "human_non_gut": {
+      "collection_date": {
+        "valid_count": 1146,
+        "valid_pct": 77.12,
+        "pseudo_missing_count": 123,
+        "pseudo_missing_pct": 8.28,
+        "absent_count": 217,
+        "absent_pct": 14.6
+      },
+      "geo_loc_name": {
+        "valid_count": 1330,
+        "valid_pct": 89.5,
+        "pseudo_missing_count": 44,
+        "pseudo_missing_pct": 2.96,
+        "absent_count": 112,
+        "absent_pct": 7.54
+      },
+      "lat_lon": {
+        "valid_count": 914,
+        "valid_pct": 61.51,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 572,
+        "absent_pct": 38.49
+      },
+      "env_broad_scale": {
+        "valid_count": 319,
+        "valid_pct": 21.47,
+        "pseudo_missing_count": 99,
+        "pseudo_missing_pct": 6.66,
+        "absent_count": 1068,
+        "absent_pct": 71.87
+      },
+      "env_local_scale": {
+        "valid_count": 492,
+        "valid_pct": 33.11,
+        "pseudo_missing_count": 99,
+        "pseudo_missing_pct": 6.66,
+        "absent_count": 895,
+        "absent_pct": 60.23
+      },
+      "env_medium": {
+        "valid_count": 923,
+        "valid_pct": 62.11,
+        "pseudo_missing_count": 9,
+        "pseudo_missing_pct": 0.61,
+        "absent_count": 554,
+        "absent_pct": 37.28
+      },
+      "host": {
+        "valid_count": 1436,
+        "valid_pct": 96.64,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 50,
+        "absent_pct": 3.36
+      },
+      "host_sex": {
+        "valid_count": 101,
+        "valid_pct": 6.8,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1385,
+        "absent_pct": 93.2
+      },
+      "host_body_site": {
+        "valid_count": 144,
+        "valid_pct": 9.69,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1342,
+        "absent_pct": 90.31
+      },
+      "host_status_or_disease": {
+        "valid_count": 0,
+        "valid_pct": 0.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1486,
+        "absent_pct": 100.0
+      },
+      "instrument_platform": {
+        "valid_count": 1486,
+        "valid_pct": 100.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 0,
+        "absent_pct": 0.0
+      },
+      "library_strategy": {
+        "valid_count": 1486,
+        "valid_pct": 100.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 0,
+        "absent_pct": 0.0
+      },
+      "mean_valid_pct": 54.83
+    },
+    "soil": {
+      "collection_date": {
+        "valid_count": 1374,
+        "valid_pct": 92.59,
+        "pseudo_missing_count": 6,
+        "pseudo_missing_pct": 0.4,
+        "absent_count": 104,
+        "absent_pct": 7.01
+      },
+      "geo_loc_name": {
+        "valid_count": 1328,
+        "valid_pct": 89.49,
+        "pseudo_missing_count": 91,
+        "pseudo_missing_pct": 6.13,
+        "absent_count": 65,
+        "absent_pct": 4.38
+      },
+      "lat_lon": {
+        "valid_count": 1154,
+        "valid_pct": 77.76,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 330,
+        "absent_pct": 22.24
+      },
+      "env_broad_scale": {
+        "valid_count": 1239,
+        "valid_pct": 83.49,
+        "pseudo_missing_count": 55,
+        "pseudo_missing_pct": 3.71,
+        "absent_count": 190,
+        "absent_pct": 12.8
+      },
+      "env_local_scale": {
+        "valid_count": 1263,
+        "valid_pct": 85.11,
+        "pseudo_missing_count": 17,
+        "pseudo_missing_pct": 1.15,
+        "absent_count": 204,
+        "absent_pct": 13.75
+      },
+      "env_medium": {
+        "valid_count": 1391,
+        "valid_pct": 93.73,
+        "pseudo_missing_count": 11,
+        "pseudo_missing_pct": 0.74,
+        "absent_count": 82,
+        "absent_pct": 5.53
+      },
+      "host": {
+        "valid_count": 11,
+        "valid_pct": 0.74,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1473,
+        "absent_pct": 99.26
+      },
+      "host_sex": {
+        "valid_count": 0,
+        "valid_pct": 0.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1484,
+        "absent_pct": 100.0
+      },
+      "host_body_site": {
+        "valid_count": 0,
+        "valid_pct": 0.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1484,
+        "absent_pct": 100.0
+      },
+      "host_status_or_disease": {
+        "valid_count": 0,
+        "valid_pct": 0.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 1484,
+        "absent_pct": 100.0
+      },
+      "instrument_platform": {
+        "valid_count": 1484,
+        "valid_pct": 100.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 0,
+        "absent_pct": 0.0
+      },
+      "library_strategy": {
+        "valid_count": 1484,
+        "valid_pct": 100.0,
+        "pseudo_missing_count": 0,
+        "pseudo_missing_pct": 0.0,
+        "absent_count": 0,
+        "absent_pct": 0.0
+      },
+      "mean_valid_pct": 60.24
+    }
+  },
+  "lexical_entropy": {
+    "host_sex": {
+      "non_missing_count": 454,
+      "unique_variants": 2,
+      "shannon_entropy": 0.998,
+      "top_variants": [
+        [
+          "female",
+          239
+        ],
+        [
+          "male",
+          215
+        ]
+      ]
+    },
+    "host_body_site": {
+      "non_missing_count": 248,
+      "unique_variants": 40,
+      "shannon_entropy": 4.4614,
+      "top_variants": [
+        [
+          "sacrum",
+          31
+        ],
+        [
+          "back",
+          27
+        ],
+        [
+          "Colon",
+          26
+        ],
+        [
+          "gut",
+          21
+        ],
+        [
+          "Feces",
+          20
+        ],
+        [
+          "tonsillar crypts",
+          18
+        ],
+        [
+          "large intestine",
+          10
+        ],
+        [
+          "left_forearm",
+          9
+        ],
+        [
+          "forehead",
+          7
+        ],
+        [
+          "UBERON:skin of forehead",
+          7
+        ]
+      ]
+    },
+    "disease": {
+      "non_missing_count": 0,
+      "unique_variants": 0,
+      "shannon_entropy": 0.0,
+      "top_variants": []
+    },
+    "host_status": {
+      "non_missing_count": 0,
+      "unique_variants": 0,
+      "shannon_entropy": 0.0,
+      "top_variants": []
+    },
+    "country": {
+      "non_missing_count": 7490,
+      "unique_variants": 339,
+      "shannon_entropy": 5.3571,
+      "top_variants": [
+        [
+          "Japan",
+          2565
+        ],
+        [
+          "Japan:Kanagawa",
+          385
+        ],
+        [
+          "Japan:Shiga, Otsu",
+          368
+        ],
+        [
+          "Japan:Nagano, Matsumoto, Shinsyu-University",
+          206
+        ],
+        [
+          "China:Henan",
+          176
+        ],
+        [
+          "Japan:Teshio Experimental Forest",
+          167
+        ],
+        [
+          "Japan:Saitama, Chichibu, The University of Tokyo Chichibu Forest",
+          142
+        ],
+        [
+          "South Korea",
+          89
+        ],
+        [
+          "China:Hangzhou",
+          85
+        ],
+        [
+          "Japan:Niigata, Minamiuonuma",
+          84
+        ]
+      ]
+    },
+    "environment_biome": {
+      "non_missing_count": 4131,
+      "unique_variants": 141,
+      "shannon_entropy": 5.3003,
+      "top_variants": [
+        [
+          "terrestrial biome",
+          601
+        ],
+        [
+          "forest biome",
+          521
+        ],
+        [
+          "rice field",
+          353
+        ],
+        [
+          "forest",
+          167
+        ],
+        [
+          "open ocean",
+          137
+        ],
+        [
+          "host-associated",
+          132
+        ],
+        [
+          "human gut",
+          130
+        ],
+        [
+          "marine biome",
+          101
+        ],
+        [
+          "organic material",
+          97
+        ],
+        [
+          "village biome",
+          85
+        ]
+      ]
+    },
+    "environment_material": {
+      "non_missing_count": 6588,
+      "unique_variants": 150,
+      "shannon_entropy": 4.4848,
+      "top_variants": [
+        [
+          "feces",
+          2043
+        ],
+        [
+          "soil",
+          731
+        ],
+        [
+          "water",
+          639
+        ],
+        [
+          "intesitinal biome",
+          358
+        ],
+        [
+          "stool",
+          214
+        ],
+        [
+          "forest soil",
+          187
+        ],
+        [
+          "tongue",
+          156
+        ],
+        [
+          "Buccal mucosa",
+          105
+        ],
+        [
+          "fecal material",
+          94
+        ],
+        [
+          "human feces",
+          92
+        ]
+      ]
+    },
+    "collection_date_format": {
+      "non_missing_count": 7748,
+      "unique_variants": 5,
+      "shannon_entropy": 1.5427,
+      "top_variants": [
+        [
+          "YYYY-MM-DD",
+          4724
+        ],
+        [
+          "YYYY",
+          1277
+        ],
+        [
+          "YYYY-MM",
+          1264
+        ],
+        [
+          "interval",
+          481
+        ],
+        [
+          "non_ISO",
+          2
+        ]
+      ]
+    }
+  },
+  "geo_consistency": {
+    "counts": {
+      "consistent": 4889,
+      "unmapped_country": 159,
+      "missing_coords": 3617,
+      "inconsistent": 60,
+      "missing_country": 58
+    },
+    "evaluable_count": 4949,
+    "inconsistent_pct_of_evaluable": 1.21,
+    "examples": [
+      {
+        "sample_accession": "SAMD00402109",
+        "study_accession": "PRJDB12221",
+        "country": "Japan:Kyoto, Kyoto, Hirosawanoike Pond",
+        "lat": "35.02",
+        "lon": "-135.71"
+      },
+      {
+        "sample_accession": "SAMD00402110",
+        "study_accession": "PRJDB12221",
+        "country": "Japan:Kyoto, Kyoto, Hirosawanoike Pond",
+        "lat": "35.02",
+        "lon": "-135.72"
+      },
+      {
+        "sample_accession": "SAMN28979176",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979181",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979189",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979190",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979192",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979198",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979206",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979208",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979215",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979219",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979222",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979225",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      },
+      {
+        "sample_accession": "SAMN28979227",
+        "study_accession": "PRJNA848005",
+        "country": "Korea: Yangsan-si",
+        "lat": "35.33",
+        "lon": "-129.01"
+      }
+    ]
+  },
+  "temporal_consistency": {
+    "counts": {
+      "valid": 7746,
+      "missing": 1035,
+      "unparseable": 2
+    },
+    "evaluable_count": 7746,
+    "inverted_pct_of_evaluable": 0.0,
+    "submission_lag_days_median": 1457.5,
+    "submission_lag_days_mean": 1678.8,
+    "examples": []
+  }
+}

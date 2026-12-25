@@ -1,0 +1,16 @@
+name: metadata-audit
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - polars>=1.0
+  - pandas>=2.2
+  - pyarrow>=16.0
+  - requests>=2.32
+  - biopython>=1.84
+  - scipy>=1.13
+  - statsmodels>=0.14
+  - matplotlib>=3.9
+  - seaborn>=0.13
+  - pytest>=8.2

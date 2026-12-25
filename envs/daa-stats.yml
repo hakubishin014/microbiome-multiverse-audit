@@ -1,0 +1,27 @@
+name: daa-stats
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base>=4.3,<4.5
+  - bioconductor-aldex2
+  - bioconductor-ancombc
+  - r-cvxr<1.8
+  - bioconductor-deseq2
+  - bioconductor-treesummarizedexperiment
+  - r-vegan
+  - r-lme4
+  - r-dplyr
+  - r-jsonlite
+  - r-optparse
+  - r-matrixstats
+  - r-statmod
+  - r-modeest
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - nbformat

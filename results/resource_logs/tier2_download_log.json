@@ -1,0 +1,23 @@
+{
+  "elapsed_total_sec": 1490.4,
+  "bioprojects": {
+    "PRJEB34168": {
+      "samples_downloaded": 65,
+      "fastq_files_verified": 130,
+      "cached_files": 17,
+      "total_bytes": 1301406801,
+      "total_gb": 1.212,
+      "elapsed_sec": 1234.1,
+      "manifest_path": "data/tier2_metadata/PRJEB34168/manifest_pe33.tsv"
+    },
+    "PRJNA642975": {
+      "samples_downloaded": 86,
+      "fastq_files_verified": 172,
+      "cached_files": 0,
+      "total_bytes": 164551195,
+      "total_gb": 0.153,
+      "elapsed_sec": 256.3,
+      "manifest_path": "data/tier2_metadata/PRJNA642975/manifest_pe33.tsv"
+    }
+  }
+}

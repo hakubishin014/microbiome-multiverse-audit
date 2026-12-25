@@ -1,0 +1,656 @@
+{
+  "total_samples": 8783,
+  "first_public_min_year": 2014,
+  "first_public_max_year": 2026,
+  "first_public_post_mixs1_n": 8783,
+  "first_public_post_mixs1_pct": 100.0,
+  "collection_pre_or_at_2011_n": 422,
+  "collection_pre_or_at_2011_pct": 4.8,
+  "collection_year_summary_by_cohort": {
+    "human_gut": {
+      "n_dated": 3954,
+      "n_total": 4500,
+      "dated_pct": 87.9,
+      "min": 2007,
+      "q25": 2015,
+      "median": 2017,
+      "q75": 2018,
+      "max": 2024
+    },
+    "human_non_gut": {
+      "n_dated": 1146,
+      "n_total": 1486,
+      "dated_pct": 77.1,
+      "min": 2009,
+      "q25": 2017,
+      "median": 2019,
+      "q75": 2020,
+      "max": 2025
+    },
+    "soil": {
+      "n_dated": 1374,
+      "n_total": 1484,
+      "dated_pct": 92.6,
+      "min": 2009,
+      "q25": 2014,
+      "median": 2017,
+      "q75": 2018,
+      "max": 2026
+    },
+    "aquatic": {
+      "n_dated": 1274,
+      "n_total": 1313,
+      "dated_pct": 97.0,
+      "min": 2003,
+      "q25": 2015,
+      "median": 2017,
+      "q75": 2017,
+      "max": 2023
+    }
+  },
+  "first_public_year_summary_by_cohort": {
+    "human_gut": {
+      "n_dated": 4500,
+      "n_total": 4500,
+      "dated_pct": 100.0,
+      "min": 2014,
+      "q25": 2020,
+      "median": 2021,
+      "q75": 2023,
+      "max": 2026
+    },
+    "human_non_gut": {
+      "n_dated": 1486,
+      "n_total": 1486,
+      "dated_pct": 100.0,
+      "min": 2016,
+      "q25": 2020,
+      "median": 2022,
+      "q75": 2022,
+      "max": 2026
+    },
+    "soil": {
+      "n_dated": 1484,
+      "n_total": 1484,
+      "dated_pct": 100.0,
+      "min": 2015,
+      "q25": 2019,
+      "median": 2020,
+      "q75": 2021,
+      "max": 2026
+    },
+    "aquatic": {
+      "n_dated": 1313,
+      "n_total": 1313,
+      "dated_pct": 100.0,
+      "min": 2015,
+      "q25": 2020,
+      "median": 2022,
+      "q75": 2022,
+      "max": 2026
+    }
+  },
+  "by_first_public_era": {
+    "2014-2017_MIxS1-4": {
+      "human": {
+        "n_samples": 351,
+        "n_bioprojects": 16,
+        "sample_mixs12_valid_pct": 58.12,
+        "bioproject_weighted_mixs12_pct": 52.08,
+        "shared8_universal_pct": 74.64,
+        "host_sex_valid_pct": 8.83,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "environmental": {
+        "n_samples": 408,
+        "n_bioprojects": 23,
+        "sample_mixs12_valid_pct": 60.76,
+        "bioproject_weighted_mixs12_pct": 57.17,
+        "shared8_universal_pct": 90.29,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "env_minus_human_sample_pp": 2.64,
+      "env_minus_human_bp_weighted_pp": 5.09,
+      "by_cohort": {
+        "human_gut": {
+          "n_samples": 265,
+          "n_bioprojects": 8,
+          "sample_mixs12_valid_pct": 54.4,
+          "bioproject_weighted_mixs12_pct": 46.88,
+          "shared8_universal_pct": 71.75,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "human_non_gut": {
+          "n_samples": 86,
+          "n_bioprojects": 8,
+          "sample_mixs12_valid_pct": 69.57,
+          "bioproject_weighted_mixs12_pct": 57.29,
+          "shared8_universal_pct": 83.58,
+          "host_sex_valid_pct": 36.05,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "soil": {
+          "n_samples": 219,
+          "n_bioprojects": 8,
+          "sample_mixs12_valid_pct": 65.98,
+          "bioproject_weighted_mixs12_pct": 59.38,
+          "shared8_universal_pct": 98.97,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "aquatic": {
+          "n_samples": 189,
+          "n_bioprojects": 15,
+          "sample_mixs12_valid_pct": 54.72,
+          "bioproject_weighted_mixs12_pct": 55.99,
+          "shared8_universal_pct": 80.23,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        }
+      }
+    },
+    "2018-2021_MIxS5": {
+      "human": {
+        "n_samples": 2638,
+        "n_bioprojects": 99,
+        "sample_mixs12_valid_pct": 59.01,
+        "bioproject_weighted_mixs12_pct": 57.25,
+        "shared8_universal_pct": 74.18,
+        "host_sex_valid_pct": 9.63,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "environmental": {
+        "n_samples": 1223,
+        "n_bioprojects": 112,
+        "sample_mixs12_valid_pct": 63.59,
+        "bioproject_weighted_mixs12_pct": 61.24,
+        "shared8_universal_pct": 95.28,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "env_minus_human_sample_pp": 4.58,
+      "env_minus_human_bp_weighted_pp": 3.99,
+      "by_cohort": {
+        "human_gut": {
+          "n_samples": 2116,
+          "n_bioprojects": 80,
+          "sample_mixs12_valid_pct": 60.49,
+          "bioproject_weighted_mixs12_pct": 58.7,
+          "shared8_universal_pct": 76.54,
+          "host_sex_valid_pct": 10.82,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "human_non_gut": {
+          "n_samples": 522,
+          "n_bioprojects": 27,
+          "sample_mixs12_valid_pct": 53.02,
+          "bioproject_weighted_mixs12_pct": 51.72,
+          "shared8_universal_pct": 64.58,
+          "host_sex_valid_pct": 4.79,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "soil": {
+          "n_samples": 938,
+          "n_bioprojects": 81,
+          "sample_mixs12_valid_pct": 63.21,
+          "bioproject_weighted_mixs12_pct": 60.17,
+          "shared8_universal_pct": 94.71,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "aquatic": {
+          "n_samples": 285,
+          "n_bioprojects": 33,
+          "sample_mixs12_valid_pct": 64.83,
+          "bioproject_weighted_mixs12_pct": 64.18,
+          "shared8_universal_pct": 97.15,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        }
+      }
+    },
+    "2022-2026_MIxS6": {
+      "human": {
+        "n_samples": 2997,
+        "n_bioprojects": 102,
+        "sample_mixs12_valid_pct": 50.91,
+        "bioproject_weighted_mixs12_pct": 57.85,
+        "shared8_universal_pct": 63.16,
+        "host_sex_valid_pct": 5.64,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "environmental": {
+        "n_samples": 1166,
+        "n_bioprojects": 64,
+        "sample_mixs12_valid_pct": 57.8,
+        "bioproject_weighted_mixs12_pct": 55.64,
+        "shared8_universal_pct": 85.93,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "env_minus_human_sample_pp": 6.89,
+      "env_minus_human_bp_weighted_pp": -2.21,
+      "by_cohort": {
+        "human_gut": {
+          "n_samples": 2119,
+          "n_bioprojects": 72,
+          "sample_mixs12_valid_pct": 49.44,
+          "bioproject_weighted_mixs12_pct": 58.59,
+          "shared8_universal_pct": 60.87,
+          "host_sex_valid_pct": 5.85,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "human_non_gut": {
+          "n_samples": 878,
+          "n_bioprojects": 30,
+          "sample_mixs12_valid_pct": 54.46,
+          "bioproject_weighted_mixs12_pct": 56.07,
+          "shared8_universal_pct": 68.68,
+          "host_sex_valid_pct": 5.13,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "soil": {
+          "n_samples": 327,
+          "n_bioprojects": 39,
+          "sample_mixs12_valid_pct": 47.88,
+          "bioproject_weighted_mixs12_pct": 55.04,
+          "shared8_universal_pct": 71.71,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "aquatic": {
+          "n_samples": 839,
+          "n_bioprojects": 25,
+          "sample_mixs12_valid_pct": 61.66,
+          "bioproject_weighted_mixs12_pct": 56.57,
+          "shared8_universal_pct": 91.46,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        }
+      }
+    }
+  },
+  "by_collection_year_era": {
+    "<=2011_pre_MIxS1": {
+      "human": {
+        "n_samples": 242,
+        "n_bioprojects": 5,
+        "sample_mixs12_valid_pct": 53.51,
+        "bioproject_weighted_mixs12_pct": 60.0,
+        "shared8_universal_pct": 67.77,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "environmental": {
+        "n_samples": 180,
+        "n_bioprojects": 4,
+        "sample_mixs12_valid_pct": 65.19,
+        "bioproject_weighted_mixs12_pct": 58.33,
+        "shared8_universal_pct": 97.78,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "env_minus_human_sample_pp": 11.68,
+      "by_cohort": {
+        "human_gut": {
+          "n_samples": 237,
+          "n_bioprojects": 4,
+          "sample_mixs12_valid_pct": 53.59,
+          "bioproject_weighted_mixs12_pct": 62.5,
+          "shared8_universal_pct": 67.88,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "human_non_gut": {
+          "n_samples": 5,
+          "n_bioprojects": 1,
+          "sample_mixs12_valid_pct": 50.0,
+          "bioproject_weighted_mixs12_pct": 50.0,
+          "shared8_universal_pct": 62.5,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "soil": {
+          "n_samples": 171,
+          "n_bioprojects": 2,
+          "sample_mixs12_valid_pct": 66.67,
+          "bioproject_weighted_mixs12_pct": 66.67,
+          "shared8_universal_pct": 100.0,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "aquatic": {
+          "n_samples": 9,
+          "n_bioprojects": 2,
+          "sample_mixs12_valid_pct": 37.04,
+          "bioproject_weighted_mixs12_pct": 50.0,
+          "shared8_universal_pct": 55.56,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        }
+      }
+    },
+    "2012-2017_MIxS1-4": {
+      "human": {
+        "n_samples": 2691,
+        "n_bioprojects": 93,
+        "sample_mixs12_valid_pct": 55.24,
+        "bioproject_weighted_mixs12_pct": 59.86,
+        "shared8_universal_pct": 69.17,
+        "host_sex_valid_pct": 6.21,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "environmental": {
+        "n_samples": 1628,
+        "n_bioprojects": 126,
+        "sample_mixs12_valid_pct": 63.06,
+        "bioproject_weighted_mixs12_pct": 60.14,
+        "shared8_universal_pct": 93.83,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "env_minus_human_sample_pp": 7.82,
+      "by_cohort": {
+        "human_gut": {
+          "n_samples": 2331,
+          "n_bioprojects": 71,
+          "sample_mixs12_valid_pct": 54.61,
+          "bioproject_weighted_mixs12_pct": 60.45,
+          "shared8_universal_pct": 68.68,
+          "host_sex_valid_pct": 4.8,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "human_non_gut": {
+          "n_samples": 360,
+          "n_bioprojects": 25,
+          "sample_mixs12_valid_pct": 59.33,
+          "bioproject_weighted_mixs12_pct": 56.67,
+          "shared8_universal_pct": 72.33,
+          "host_sex_valid_pct": 15.28,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "soil": {
+          "n_samples": 617,
+          "n_bioprojects": 77,
+          "sample_mixs12_valid_pct": 61.71,
+          "bioproject_weighted_mixs12_pct": 59.63,
+          "shared8_universal_pct": 92.53,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "aquatic": {
+          "n_samples": 1011,
+          "n_bioprojects": 50,
+          "sample_mixs12_valid_pct": 63.88,
+          "bioproject_weighted_mixs12_pct": 61.05,
+          "shared8_universal_pct": 94.62,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        }
+      }
+    },
+    "2018-2021_MIxS5": {
+      "human": {
+        "n_samples": 2050,
+        "n_bioprojects": 107,
+        "sample_mixs12_valid_pct": 58.82,
+        "bioproject_weighted_mixs12_pct": 60.33,
+        "shared8_universal_pct": 73.74,
+        "host_sex_valid_pct": 12.68,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "environmental": {
+        "n_samples": 675,
+        "n_bioprojects": 56,
+        "sample_mixs12_valid_pct": 63.1,
+        "bioproject_weighted_mixs12_pct": 61.36,
+        "shared8_universal_pct": 94.5,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "env_minus_human_sample_pp": 4.28,
+      "by_cohort": {
+        "human_gut": {
+          "n_samples": 1313,
+          "n_bioprojects": 75,
+          "sample_mixs12_valid_pct": 61.23,
+          "bioproject_weighted_mixs12_pct": 61.34,
+          "shared8_universal_pct": 76.95,
+          "host_sex_valid_pct": 16.3,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "human_non_gut": {
+          "n_samples": 737,
+          "n_bioprojects": 37,
+          "sample_mixs12_valid_pct": 54.54,
+          "bioproject_weighted_mixs12_pct": 56.9,
+          "shared8_universal_pct": 68.03,
+          "host_sex_valid_pct": 6.24,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "soil": {
+          "n_samples": 470,
+          "n_bioprojects": 31,
+          "sample_mixs12_valid_pct": 65.28,
+          "bioproject_weighted_mixs12_pct": 62.15,
+          "shared8_universal_pct": 97.77,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "aquatic": {
+          "n_samples": 205,
+          "n_bioprojects": 26,
+          "sample_mixs12_valid_pct": 58.09,
+          "bioproject_weighted_mixs12_pct": 60.63,
+          "shared8_universal_pct": 87.01,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        }
+      }
+    },
+    "2022-2026_MIxS6": {
+      "human": {
+        "n_samples": 117,
+        "n_bioprojects": 9,
+        "sample_mixs12_valid_pct": 55.84,
+        "bioproject_weighted_mixs12_pct": 52.78,
+        "shared8_universal_pct": 71.26,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "environmental": {
+        "n_samples": 165,
+        "n_bioprojects": 11,
+        "sample_mixs12_valid_pct": 51.41,
+        "bioproject_weighted_mixs12_pct": 51.52,
+        "shared8_universal_pct": 76.89,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "env_minus_human_sample_pp": -4.43,
+      "by_cohort": {
+        "human_gut": {
+          "n_samples": 73,
+          "n_bioprojects": 5,
+          "sample_mixs12_valid_pct": 57.08,
+          "bioproject_weighted_mixs12_pct": 55.0,
+          "shared8_universal_pct": 73.12,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "human_non_gut": {
+          "n_samples": 44,
+          "n_bioprojects": 4,
+          "sample_mixs12_valid_pct": 53.79,
+          "bioproject_weighted_mixs12_pct": 50.0,
+          "shared8_universal_pct": 68.18,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "soil": {
+          "n_samples": 116,
+          "n_bioprojects": 9,
+          "sample_mixs12_valid_pct": 48.71,
+          "bioproject_weighted_mixs12_pct": 50.0,
+          "shared8_universal_pct": 72.74,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "aquatic": {
+          "n_samples": 49,
+          "n_bioprojects": 2,
+          "sample_mixs12_valid_pct": 57.82,
+          "bioproject_weighted_mixs12_pct": 58.33,
+          "shared8_universal_pct": 86.74,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        }
+      }
+    },
+    "missing_date": {
+      "human": {
+        "n_samples": 886,
+        "n_bioprojects": 31,
+        "sample_mixs12_valid_pct": 45.06,
+        "bioproject_weighted_mixs12_pct": 38.71,
+        "shared8_universal_pct": 55.43,
+        "host_sex_valid_pct": 3.05,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "environmental": {
+        "n_samples": 149,
+        "n_bioprojects": 17,
+        "sample_mixs12_valid_pct": 30.09,
+        "bioproject_weighted_mixs12_pct": 38.07,
+        "shared8_universal_pct": 45.14,
+        "host_sex_valid_pct": 0.0,
+        "host_status_or_disease_valid_pct": 0.0
+      },
+      "env_minus_human_sample_pp": -14.97,
+      "by_cohort": {
+        "human_gut": {
+          "n_samples": 546,
+          "n_bioprojects": 22,
+          "sample_mixs12_valid_pct": 41.44,
+          "bioproject_weighted_mixs12_pct": 41.67,
+          "shared8_universal_pct": 50.19,
+          "host_sex_valid_pct": 4.95,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "human_non_gut": {
+          "n_samples": 340,
+          "n_bioprojects": 10,
+          "sample_mixs12_valid_pct": 50.88,
+          "bioproject_weighted_mixs12_pct": 35.83,
+          "shared8_universal_pct": 63.86,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "soil": {
+          "n_samples": 110,
+          "n_bioprojects": 11,
+          "sample_mixs12_valid_pct": 32.65,
+          "bioproject_weighted_mixs12_pct": 45.45,
+          "shared8_universal_pct": 48.98,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        },
+        "aquatic": {
+          "n_samples": 39,
+          "n_bioprojects": 6,
+          "sample_mixs12_valid_pct": 22.86,
+          "bioproject_weighted_mixs12_pct": 24.54,
+          "shared8_universal_pct": 34.29,
+          "host_sex_valid_pct": 0.0,
+          "host_status_or_disease_valid_pct": 0.0
+        }
+      }
+    }
+  },
+  "shared_8_universal_by_first_public_era": {
+    "2014-2017_MIxS1-4": {
+      "human_shared8_pct": 74.64,
+      "environmental_shared8_pct": 90.29,
+      "env_minus_human_pp": 15.65
+    },
+    "2018-2021_MIxS5": {
+      "human_shared8_pct": 74.18,
+      "environmental_shared8_pct": 95.28,
+      "env_minus_human_pp": 21.1
+    },
+    "2022-2026_MIxS6": {
+      "human_shared8_pct": 63.16,
+      "environmental_shared8_pct": 85.93,
+      "env_minus_human_pp": 22.77
+    },
+    "all_2014-2026": {
+      "human_shared8_pct": 68.69,
+      "environmental_shared8_pct": 90.65,
+      "env_minus_human_pp": 21.96
+    }
+  },
+  "human_field_shift_2018_21_vs_2022_26": {
+    "collection_date": {
+      "era_2018_2021_pct": 84.12,
+      "era_2022_2026_pct": 86.72,
+      "diff_pp": 2.6
+    },
+    "env_broad_scale": {
+      "era_2018_2021_pct": 32.18,
+      "era_2022_2026_pct": 25.43,
+      "diff_pp": -6.75
+    },
+    "env_local_scale": {
+      "era_2018_2021_pct": 42.0,
+      "era_2022_2026_pct": 27.86,
+      "diff_pp": -14.14
+    },
+    "env_medium": {
+      "era_2018_2021_pct": 81.54,
+      "era_2022_2026_pct": 54.39,
+      "diff_pp": -27.15
+    },
+    "geo_loc_name": {
+      "era_2018_2021_pct": 93.29,
+      "era_2022_2026_pct": 74.07,
+      "diff_pp": -19.22
+    },
+    "host": {
+      "era_2018_2021_pct": 99.66,
+      "era_2022_2026_pct": 97.5,
+      "diff_pp": -2.16
+    },
+    "host_body_site": {
+      "era_2018_2021_pct": 5.46,
+      "era_2022_2026_pct": 2.54,
+      "diff_pp": -2.92
+    },
+    "host_sex": {
+      "era_2018_2021_pct": 9.63,
+      "era_2022_2026_pct": 5.64,
+      "diff_pp": -3.99
+    },
+    "host_status_or_disease": {
+      "era_2018_2021_pct": 0.0,
+      "era_2022_2026_pct": 0.0,
+      "diff_pp": 0.0
+    },
+    "instrument_platform": {
+      "era_2018_2021_pct": 100.0,
+      "era_2022_2026_pct": 100.0,
+      "diff_pp": 0.0
+    },
+    "lat_lon": {
+      "era_2018_2021_pct": 60.27,
+      "era_2022_2026_pct": 36.77,
+      "diff_pp": -23.5
+    },
+    "library_strategy": {
+      "era_2018_2021_pct": 100.0,
+      "era_2022_2026_pct": 100.0,
+      "diff_pp": 0.0
+    }
+  }
+}

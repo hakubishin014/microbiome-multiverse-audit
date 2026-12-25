@@ -1,0 +1,768 @@
+{
+  "total_rows_loaded": 471990,
+  "converged_valid_rows": 424225,
+  "cohorts": {
+    "PRJEB34168": {
+      "n_specifications": 720,
+      "n_balanced_core_specifications": 540,
+      "n_balanced_core_genera": 21,
+      "n_block2_4db_specifications": 360,
+      "n_block2_4db_genera": 16,
+      "n_block3_version_specifications": 180,
+      "n_block3_version_genera": 61,
+      "flip_metrics": {
+        "n_genera_tested_multi_spec": 496,
+        "n_ever_significant_genera": 369,
+        "n_sig_flip_genera": 369,
+        "sig_flip_genus_pct": 100.0,
+        "n_sig_sign_flip_genera": 63,
+        "sig_sign_flip_genus_pct": 17.07,
+        "n_any_sign_flip_genera": 438,
+        "any_sign_flip_genus_pct": 88.31,
+        "mean_spec_sig_flip_rate_ever_sig": 0.0641,
+        "mean_spec_sign_flip_rate_all": 0.1959
+      },
+      "orthogonal_core_anova_pct": {
+        "lfc": {
+          "daa_method": 33.99,
+          "metadata_condition": 20.97,
+          "reference_db": 4.8,
+          "denoiser": 3.84,
+          "qc_profile": 1.16,
+          "prevalence": 0.01,
+          "two_way_interactions": 25.85,
+          "higher_order_residual": 9.38
+        },
+        "lfc_rank": {
+          "daa_method": 34.86,
+          "metadata_condition": 21.74,
+          "reference_db": 5.05,
+          "denoiser": 3.78,
+          "qc_profile": 1.03,
+          "prevalence": 0.01,
+          "two_way_interactions": 23.54,
+          "higher_order_residual": 9.98
+        },
+        "neg_log10_p": {
+          "daa_method": 27.85,
+          "metadata_condition": 13.87,
+          "reference_db": 3.25,
+          "denoiser": 3.21,
+          "qc_profile": 0.61,
+          "prevalence": 0.03,
+          "two_way_interactions": 32.14,
+          "higher_order_residual": 19.04
+        },
+        "neg_log10_p_rank": {
+          "daa_method": 28.45,
+          "metadata_condition": 14.78,
+          "reference_db": 3.89,
+          "denoiser": 2.91,
+          "qc_profile": 0.51,
+          "prevalence": 0.02,
+          "two_way_interactions": 29.7,
+          "higher_order_residual": 19.73
+        },
+        "z_lfc": {
+          "daa_method": 35.44,
+          "metadata_condition": 20.66,
+          "reference_db": 4.49,
+          "denoiser": 4.86,
+          "qc_profile": 1.19,
+          "prevalence": 0.23,
+          "two_way_interactions": 25.35,
+          "higher_order_residual": 7.78
+        },
+        "z_lfc_rank": {
+          "daa_method": 35.57,
+          "metadata_condition": 19.49,
+          "reference_db": 5.22,
+          "denoiser": 5.21,
+          "qc_profile": 1.03,
+          "prevalence": 0.45,
+          "two_way_interactions": 25.22,
+          "higher_order_residual": 7.82
+        }
+      },
+      "orthogonal_two_way_interactions_pct": {
+        "lfc": {
+          "daa_method:metadata_condition": 9.78,
+          "daa_method:reference_db": 2.24,
+          "daa_method:denoiser": 8.19,
+          "daa_method:qc_profile": 1.1,
+          "daa_method:prevalence": 0.15,
+          "metadata_condition:reference_db": 0.46,
+          "metadata_condition:denoiser": 0.79,
+          "metadata_condition:qc_profile": 0.25,
+          "metadata_condition:prevalence": 0.01,
+          "reference_db:denoiser": 0.65,
+          "reference_db:qc_profile": 0.11,
+          "reference_db:prevalence": 0.01,
+          "denoiser:qc_profile": 2.12,
+          "denoiser:prevalence": 0.0,
+          "qc_profile:prevalence": 0.0
+        },
+        "lfc_rank": {
+          "daa_method:metadata_condition": 7.19,
+          "daa_method:reference_db": 2.3,
+          "daa_method:denoiser": 8.51,
+          "daa_method:qc_profile": 1.11,
+          "daa_method:prevalence": 0.17,
+          "metadata_condition:reference_db": 0.49,
+          "metadata_condition:denoiser": 0.96,
+          "metadata_condition:qc_profile": 0.18,
+          "metadata_condition:prevalence": 0.02,
+          "reference_db:denoiser": 0.57,
+          "reference_db:qc_profile": 0.07,
+          "reference_db:prevalence": 0.02,
+          "denoiser:qc_profile": 1.94,
+          "denoiser:prevalence": 0.01,
+          "qc_profile:prevalence": 0.01
+        },
+        "neg_log10_p": {
+          "daa_method:metadata_condition": 13.19,
+          "daa_method:reference_db": 3.15,
+          "daa_method:denoiser": 9.49,
+          "daa_method:qc_profile": 1.49,
+          "daa_method:prevalence": 0.14,
+          "metadata_condition:reference_db": 1.01,
+          "metadata_condition:denoiser": 1.76,
+          "metadata_condition:qc_profile": 0.31,
+          "metadata_condition:prevalence": 0.06,
+          "reference_db:denoiser": 0.27,
+          "reference_db:qc_profile": 0.05,
+          "reference_db:prevalence": 0.04,
+          "denoiser:qc_profile": 1.15,
+          "denoiser:prevalence": 0.02,
+          "qc_profile:prevalence": 0.01
+        },
+        "neg_log10_p_rank": {
+          "daa_method:metadata_condition": 12.74,
+          "daa_method:reference_db": 2.92,
+          "daa_method:denoiser": 8.21,
+          "daa_method:qc_profile": 1.3,
+          "daa_method:prevalence": 0.11,
+          "metadata_condition:reference_db": 0.88,
+          "metadata_condition:denoiser": 1.76,
+          "metadata_condition:qc_profile": 0.31,
+          "metadata_condition:prevalence": 0.05,
+          "reference_db:denoiser": 0.3,
+          "reference_db:qc_profile": 0.09,
+          "reference_db:prevalence": 0.04,
+          "denoiser:qc_profile": 0.94,
+          "denoiser:prevalence": 0.03,
+          "qc_profile:prevalence": 0.01
+        },
+        "z_lfc": {
+          "daa_method:metadata_condition": 10.94,
+          "daa_method:reference_db": 1.55,
+          "daa_method:denoiser": 6.52,
+          "daa_method:qc_profile": 0.92,
+          "daa_method:prevalence": 0.51,
+          "metadata_condition:reference_db": 0.52,
+          "metadata_condition:denoiser": 0.75,
+          "metadata_condition:qc_profile": 0.21,
+          "metadata_condition:prevalence": 0.04,
+          "reference_db:denoiser": 0.87,
+          "reference_db:qc_profile": 0.13,
+          "reference_db:prevalence": 0.01,
+          "denoiser:qc_profile": 2.3,
+          "denoiser:prevalence": 0.06,
+          "qc_profile:prevalence": 0.03
+        },
+        "z_lfc_rank": {
+          "daa_method:metadata_condition": 10.67,
+          "daa_method:reference_db": 1.82,
+          "daa_method:denoiser": 6.48,
+          "daa_method:qc_profile": 0.76,
+          "daa_method:prevalence": 0.63,
+          "metadata_condition:reference_db": 0.63,
+          "metadata_condition:denoiser": 0.75,
+          "metadata_condition:qc_profile": 0.21,
+          "metadata_condition:prevalence": 0.09,
+          "reference_db:denoiser": 0.91,
+          "reference_db:qc_profile": 0.12,
+          "reference_db:prevalence": 0.02,
+          "denoiser:qc_profile": 2.06,
+          "denoiser:prevalence": 0.05,
+          "qc_profile:prevalence": 0.02
+        }
+      },
+      "block2_4db_pct": {
+        "lfc": {
+          "daa_method": 32.69,
+          "metadata_condition": 12.7,
+          "reference_db": 7.45,
+          "denoiser": 10.4,
+          "prevalence": 0.0,
+          "two_way_interactions": 27.94,
+          "higher_order_residual": 8.82
+        },
+        "lfc_rank": {
+          "daa_method": 33.29,
+          "metadata_condition": 12.13,
+          "reference_db": 7.44,
+          "denoiser": 11.1,
+          "prevalence": 0.0,
+          "two_way_interactions": 26.4,
+          "higher_order_residual": 9.63
+        },
+        "neg_log10_p": {
+          "daa_method": 26.27,
+          "metadata_condition": 9.91,
+          "reference_db": 4.8,
+          "denoiser": 6.62,
+          "prevalence": 0.03,
+          "two_way_interactions": 33.01,
+          "higher_order_residual": 19.36
+        },
+        "neg_log10_p_rank": {
+          "daa_method": 26.98,
+          "metadata_condition": 11.5,
+          "reference_db": 5.09,
+          "denoiser": 6.28,
+          "prevalence": 0.02,
+          "two_way_interactions": 31.23,
+          "higher_order_residual": 18.91
+        }
+      },
+      "block3_version_pct": {
+        "lfc": {
+          "daa_method": 31.85,
+          "metadata_condition": 15.82,
+          "denoiser": 16.93,
+          "env_tag": 0.0,
+          "prevalence": 0.01,
+          "two_way_interactions": 29.74,
+          "higher_order_residual": 5.66
+        },
+        "lfc_rank": {
+          "daa_method": 31.32,
+          "metadata_condition": 17.22,
+          "denoiser": 17.53,
+          "env_tag": 0.0,
+          "prevalence": 0.03,
+          "two_way_interactions": 28.58,
+          "higher_order_residual": 5.33
+        },
+        "neg_log10_p": {
+          "daa_method": 24.94,
+          "metadata_condition": 13.72,
+          "denoiser": 10.71,
+          "env_tag": 0.0,
+          "prevalence": 0.06,
+          "two_way_interactions": 38.68,
+          "higher_order_residual": 11.88
+        },
+        "neg_log10_p_rank": {
+          "daa_method": 25.67,
+          "metadata_condition": 16.56,
+          "denoiser": 11.67,
+          "env_tag": 0.0,
+          "prevalence": 0.06,
+          "two_way_interactions": 34.43,
+          "higher_order_residual": 11.6
+        }
+      },
+      "within_db_survivorship_pct": {
+        "silva-138.2": {
+          "n_specs": 180,
+          "n_ubiquitous_genera": 58,
+          "lfc_eta2_pct": {
+            "daa_method": 36.26,
+            "metadata_condition": 20.04,
+            "denoiser": 7.07,
+            "qc_profile": 1.56,
+            "prevalence": 0.05,
+            "two_way_interactions": 25.81,
+            "higher_order_residual": 9.22
+          },
+          "lfc_rank_eta2_pct": {
+            "daa_method": 36.69,
+            "metadata_condition": 21.99,
+            "denoiser": 6.9,
+            "qc_profile": 1.42,
+            "prevalence": 0.08,
+            "two_way_interactions": 24.84,
+            "higher_order_residual": 8.07
+          }
+        },
+        "silva-138": {
+          "n_specs": 180,
+          "n_ubiquitous_genera": 60,
+          "lfc_eta2_pct": {
+            "daa_method": 38.74,
+            "metadata_condition": 17.18,
+            "denoiser": 5.82,
+            "qc_profile": 1.44,
+            "prevalence": 0.02,
+            "two_way_interactions": 25.31,
+            "higher_order_residual": 11.49
+          },
+          "lfc_rank_eta2_pct": {
+            "daa_method": 39.35,
+            "metadata_condition": 18.58,
+            "denoiser": 6.73,
+            "qc_profile": 1.32,
+            "prevalence": 0.06,
+            "two_way_interactions": 23.85,
+            "higher_order_residual": 10.11
+          }
+        },
+        "gg2-2024.09": {
+          "n_specs": 180,
+          "n_ubiquitous_genera": 60,
+          "lfc_eta2_pct": {
+            "daa_method": 36.24,
+            "metadata_condition": 17.29,
+            "denoiser": 7.37,
+            "qc_profile": 2.17,
+            "prevalence": 0.0,
+            "two_way_interactions": 26.68,
+            "higher_order_residual": 10.25
+          },
+          "lfc_rank_eta2_pct": {
+            "daa_method": 36.33,
+            "metadata_condition": 18.77,
+            "denoiser": 7.64,
+            "qc_profile": 1.93,
+            "prevalence": 0.02,
+            "two_way_interactions": 25.74,
+            "higher_order_residual": 9.58
+          }
+        }
+      },
+      "permanova_disease_summary": {
+        "M0_unadjusted": {
+          "bray_curtis": {
+            "mean_r2_pct": 4.17,
+            "sd_r2_pct": 0.41,
+            "sig_pct": 100.0
+          },
+          "aitchison": {
+            "mean_r2_pct": 3.33,
+            "sd_r2_pct": 0.42,
+            "sig_pct": 95.8
+          }
+        },
+        "M1_normalized": {
+          "bray_curtis": {
+            "mean_r2_pct": 3.87,
+            "sd_r2_pct": 0.38,
+            "sig_pct": 100.0
+          },
+          "aitchison": {
+            "mean_r2_pct": 3.36,
+            "sd_r2_pct": 0.4,
+            "sig_pct": 100.0
+          }
+        },
+        "M2_adjusted": {
+          "bray_curtis": {
+            "mean_r2_pct": 2.48,
+            "sd_r2_pct": 0.23,
+            "sig_pct": 0.0
+          },
+          "aitchison": {
+            "mean_r2_pct": 2.26,
+            "sd_r2_pct": 0.24,
+            "sig_pct": 54.2
+          }
+        }
+      }
+    },
+    "PRJNA642975": {
+      "n_specifications": 720,
+      "n_balanced_core_specifications": 540,
+      "n_balanced_core_genera": 33,
+      "n_block2_4db_specifications": 360,
+      "n_block2_4db_genera": 28,
+      "n_block3_version_specifications": 180,
+      "n_block3_version_genera": 85,
+      "flip_metrics": {
+        "n_genera_tested_multi_spec": 2541,
+        "n_ever_significant_genera": 2513,
+        "n_sig_flip_genera": 2513,
+        "sig_flip_genus_pct": 100.0,
+        "n_sig_sign_flip_genera": 328,
+        "sig_sign_flip_genus_pct": 13.05,
+        "n_any_sign_flip_genera": 2500,
+        "any_sign_flip_genus_pct": 98.39,
+        "mean_spec_sig_flip_rate_ever_sig": 0.2688,
+        "mean_spec_sign_flip_rate_all": 0.3003
+      },
+      "orthogonal_core_anova_pct": {
+        "lfc": {
+          "daa_method": 19.51,
+          "metadata_condition": 43.72,
+          "reference_db": 6.92,
+          "denoiser": 4.48,
+          "qc_profile": 0.16,
+          "prevalence": 0.08,
+          "two_way_interactions": 21.2,
+          "higher_order_residual": 3.92
+        },
+        "lfc_rank": {
+          "daa_method": 19.48,
+          "metadata_condition": 43.41,
+          "reference_db": 6.4,
+          "denoiser": 4.19,
+          "qc_profile": 0.19,
+          "prevalence": 0.07,
+          "two_way_interactions": 21.47,
+          "higher_order_residual": 4.79
+        },
+        "neg_log10_p": {
+          "daa_method": 19.72,
+          "metadata_condition": 33.36,
+          "reference_db": 1.88,
+          "denoiser": 4.7,
+          "qc_profile": 0.08,
+          "prevalence": 0.21,
+          "two_way_interactions": 29.79,
+          "higher_order_residual": 10.27
+        },
+        "neg_log10_p_rank": {
+          "daa_method": 17.41,
+          "metadata_condition": 40.5,
+          "reference_db": 1.7,
+          "denoiser": 4.74,
+          "qc_profile": 0.12,
+          "prevalence": 0.08,
+          "two_way_interactions": 25.15,
+          "higher_order_residual": 10.31
+        },
+        "z_lfc": {
+          "daa_method": 8.49,
+          "metadata_condition": 46.3,
+          "reference_db": 5.62,
+          "denoiser": 12.86,
+          "qc_profile": 0.09,
+          "prevalence": 0.25,
+          "two_way_interactions": 21.82,
+          "higher_order_residual": 4.58
+        },
+        "z_lfc_rank": {
+          "daa_method": 10.32,
+          "metadata_condition": 42.66,
+          "reference_db": 5.9,
+          "denoiser": 13.7,
+          "qc_profile": 0.2,
+          "prevalence": 0.51,
+          "two_way_interactions": 21.4,
+          "higher_order_residual": 5.3
+        }
+      },
+      "orthogonal_two_way_interactions_pct": {
+        "lfc": {
+          "daa_method:metadata_condition": 9.04,
+          "daa_method:reference_db": 0.39,
+          "daa_method:denoiser": 6.26,
+          "daa_method:qc_profile": 0.09,
+          "daa_method:prevalence": 0.26,
+          "metadata_condition:reference_db": 2.09,
+          "metadata_condition:denoiser": 1.85,
+          "metadata_condition:qc_profile": 0.04,
+          "metadata_condition:prevalence": 0.05,
+          "reference_db:denoiser": 0.78,
+          "reference_db:qc_profile": 0.03,
+          "reference_db:prevalence": 0.0,
+          "denoiser:qc_profile": 0.29,
+          "denoiser:prevalence": 0.02,
+          "qc_profile:prevalence": 0.0
+        },
+        "lfc_rank": {
+          "daa_method:metadata_condition": 9.8,
+          "daa_method:reference_db": 0.55,
+          "daa_method:denoiser": 5.71,
+          "daa_method:qc_profile": 0.1,
+          "daa_method:prevalence": 0.24,
+          "metadata_condition:reference_db": 1.79,
+          "metadata_condition:denoiser": 2.05,
+          "metadata_condition:qc_profile": 0.04,
+          "metadata_condition:prevalence": 0.05,
+          "reference_db:denoiser": 0.73,
+          "reference_db:qc_profile": 0.02,
+          "reference_db:prevalence": 0.0,
+          "denoiser:qc_profile": 0.34,
+          "denoiser:prevalence": 0.04,
+          "qc_profile:prevalence": 0.0
+        },
+        "neg_log10_p": {
+          "daa_method:metadata_condition": 13.22,
+          "daa_method:reference_db": 2.01,
+          "daa_method:denoiser": 8.79,
+          "daa_method:qc_profile": 0.11,
+          "daa_method:prevalence": 0.56,
+          "metadata_condition:reference_db": 1.1,
+          "metadata_condition:denoiser": 2.56,
+          "metadata_condition:qc_profile": 0.08,
+          "metadata_condition:prevalence": 0.11,
+          "reference_db:denoiser": 1.02,
+          "reference_db:qc_profile": 0.02,
+          "reference_db:prevalence": 0.02,
+          "denoiser:qc_profile": 0.17,
+          "denoiser:prevalence": 0.02,
+          "qc_profile:prevalence": 0.0
+        },
+        "neg_log10_p_rank": {
+          "daa_method:metadata_condition": 12.0,
+          "daa_method:reference_db": 1.81,
+          "daa_method:denoiser": 6.31,
+          "daa_method:qc_profile": 0.09,
+          "daa_method:prevalence": 0.24,
+          "metadata_condition:reference_db": 1.02,
+          "metadata_condition:denoiser": 2.07,
+          "metadata_condition:qc_profile": 0.13,
+          "metadata_condition:prevalence": 0.04,
+          "reference_db:denoiser": 1.1,
+          "reference_db:qc_profile": 0.02,
+          "reference_db:prevalence": 0.01,
+          "denoiser:qc_profile": 0.25,
+          "denoiser:prevalence": 0.04,
+          "qc_profile:prevalence": 0.0
+        },
+        "z_lfc": {
+          "daa_method:metadata_condition": 6.53,
+          "daa_method:reference_db": 0.38,
+          "daa_method:denoiser": 5.39,
+          "daa_method:qc_profile": 0.06,
+          "daa_method:prevalence": 0.12,
+          "metadata_condition:reference_db": 1.42,
+          "metadata_condition:denoiser": 6.46,
+          "metadata_condition:qc_profile": 0.04,
+          "metadata_condition:prevalence": 0.11,
+          "reference_db:denoiser": 0.93,
+          "reference_db:qc_profile": 0.02,
+          "reference_db:prevalence": 0.02,
+          "denoiser:qc_profile": 0.18,
+          "denoiser:prevalence": 0.16,
+          "qc_profile:prevalence": 0.0
+        },
+        "z_lfc_rank": {
+          "daa_method:metadata_condition": 6.66,
+          "daa_method:reference_db": 0.43,
+          "daa_method:denoiser": 6.3,
+          "daa_method:qc_profile": 0.09,
+          "daa_method:prevalence": 0.28,
+          "metadata_condition:reference_db": 1.53,
+          "metadata_condition:denoiser": 4.36,
+          "metadata_condition:qc_profile": 0.03,
+          "metadata_condition:prevalence": 0.12,
+          "reference_db:denoiser": 0.78,
+          "reference_db:qc_profile": 0.02,
+          "reference_db:prevalence": 0.02,
+          "denoiser:qc_profile": 0.4,
+          "denoiser:prevalence": 0.38,
+          "qc_profile:prevalence": 0.0
+        }
+      },
+      "block2_4db_pct": {
+        "lfc": {
+          "daa_method": 19.14,
+          "metadata_condition": 44.97,
+          "reference_db": 7.74,
+          "denoiser": 3.62,
+          "prevalence": 0.1,
+          "two_way_interactions": 20.8,
+          "higher_order_residual": 3.62
+        },
+        "lfc_rank": {
+          "daa_method": 18.5,
+          "metadata_condition": 44.73,
+          "reference_db": 6.94,
+          "denoiser": 3.91,
+          "prevalence": 0.08,
+          "two_way_interactions": 21.37,
+          "higher_order_residual": 4.47
+        },
+        "neg_log10_p": {
+          "daa_method": 19.37,
+          "metadata_condition": 34.49,
+          "reference_db": 4.23,
+          "denoiser": 3.79,
+          "prevalence": 0.22,
+          "two_way_interactions": 28.87,
+          "higher_order_residual": 9.03
+        },
+        "neg_log10_p_rank": {
+          "daa_method": 16.9,
+          "metadata_condition": 41.47,
+          "reference_db": 4.23,
+          "denoiser": 3.87,
+          "prevalence": 0.09,
+          "two_way_interactions": 25.05,
+          "higher_order_residual": 8.4
+        }
+      },
+      "block3_version_pct": {
+        "lfc": {
+          "daa_method": 20.17,
+          "metadata_condition": 45.2,
+          "denoiser": 7.68,
+          "env_tag": 0.0,
+          "prevalence": 0.07,
+          "two_way_interactions": 23.46,
+          "higher_order_residual": 3.42
+        },
+        "lfc_rank": {
+          "daa_method": 19.01,
+          "metadata_condition": 44.9,
+          "denoiser": 7.71,
+          "env_tag": 0.0,
+          "prevalence": 0.06,
+          "two_way_interactions": 24.68,
+          "higher_order_residual": 3.63
+        },
+        "neg_log10_p": {
+          "daa_method": 20.24,
+          "metadata_condition": 31.82,
+          "denoiser": 7.86,
+          "env_tag": 0.0,
+          "prevalence": 0.23,
+          "two_way_interactions": 31.22,
+          "higher_order_residual": 8.64
+        },
+        "neg_log10_p_rank": {
+          "daa_method": 17.31,
+          "metadata_condition": 39.43,
+          "denoiser": 7.47,
+          "env_tag": 0.0,
+          "prevalence": 0.09,
+          "two_way_interactions": 27.47,
+          "higher_order_residual": 8.22
+        }
+      },
+      "within_db_survivorship_pct": {
+        "silva-138.2": {
+          "n_specs": 180,
+          "n_ubiquitous_genera": 70,
+          "lfc_eta2_pct": {
+            "daa_method": 21.66,
+            "metadata_condition": 42.97,
+            "denoiser": 7.21,
+            "qc_profile": 0.2,
+            "prevalence": 0.09,
+            "two_way_interactions": 23.51,
+            "higher_order_residual": 4.36
+          },
+          "lfc_rank_eta2_pct": {
+            "daa_method": 18.98,
+            "metadata_condition": 45.97,
+            "denoiser": 6.75,
+            "qc_profile": 0.2,
+            "prevalence": 0.06,
+            "two_way_interactions": 23.28,
+            "higher_order_residual": 4.75
+          }
+        },
+        "silva-138": {
+          "n_specs": 180,
+          "n_ubiquitous_genera": 73,
+          "lfc_eta2_pct": {
+            "daa_method": 21.14,
+            "metadata_condition": 45.15,
+            "denoiser": 6.53,
+            "qc_profile": 0.29,
+            "prevalence": 0.12,
+            "two_way_interactions": 22.72,
+            "higher_order_residual": 4.05
+          },
+          "lfc_rank_eta2_pct": {
+            "daa_method": 19.12,
+            "metadata_condition": 46.63,
+            "denoiser": 6.15,
+            "qc_profile": 0.25,
+            "prevalence": 0.1,
+            "two_way_interactions": 23.26,
+            "higher_order_residual": 4.5
+          }
+        },
+        "gg2-2024.09": {
+          "n_specs": 180,
+          "n_ubiquitous_genera": 82,
+          "lfc_eta2_pct": {
+            "daa_method": 19.69,
+            "metadata_condition": 45.62,
+            "denoiser": 6.91,
+            "qc_profile": 0.23,
+            "prevalence": 0.08,
+            "two_way_interactions": 22.85,
+            "higher_order_residual": 4.63
+          },
+          "lfc_rank_eta2_pct": {
+            "daa_method": 18.14,
+            "metadata_condition": 46.09,
+            "denoiser": 6.54,
+            "qc_profile": 0.21,
+            "prevalence": 0.07,
+            "two_way_interactions": 24.14,
+            "higher_order_residual": 4.8
+          }
+        }
+      },
+      "permanova_disease_summary": {
+        "M0_unadjusted": {
+          "bray_curtis": {
+            "mean_r2_pct": 10.45,
+            "sd_r2_pct": 2.14,
+            "sig_pct": 100.0
+          },
+          "aitchison": {
+            "mean_r2_pct": 19.5,
+            "sd_r2_pct": 3.98,
+            "sig_pct": 100.0
+          }
+        },
+        "M1_normalized": {
+          "bray_curtis": {
+            "mean_r2_pct": 9.82,
+            "sd_r2_pct": 1.96,
+            "sig_pct": 100.0
+          },
+          "aitchison": {
+            "mean_r2_pct": 18.61,
+            "sd_r2_pct": 3.6,
+            "sig_pct": 100.0
+          }
+        },
+        "M2_adjusted": {
+          "bray_curtis": {
+            "mean_r2_pct": 1.48,
+            "sd_r2_pct": 0.18,
+            "sig_pct": 0.0
+          },
+          "aitchison": {
+            "mean_r2_pct": 0.84,
+            "sd_r2_pct": 0.23,
+            "sig_pct": 0.0
+          }
+        }
+      }
+    }
+  },
+  "nomenclature_drift_audit": [
+    {
+      "bioproject": "PRJEB34168",
+      "comparison": "SILVA_138.2 vs GG2_2024.09 (identical DADA2 ASVs)",
+      "silva_raw_genera": 229,
+      "gg2_raw_genera": 369,
+      "raw_jaccard": 0.1936,
+      "silva_canonical_genera": 229,
+      "gg2_canonical_genera": 336,
+      "canonical_jaccard": 0.3389,
+      "jaccard_gain_from_harmonization": 0.1452
+    },
+    {
+      "bioproject": "PRJNA642975",
+      "comparison": "SILVA_138.2 vs GG2_2024.09 (identical DADA2 ASVs)",
+      "silva_raw_genera": 357,
+      "gg2_raw_genera": 532,
+      "raw_jaccard": 0.1744,
+      "silva_canonical_genera": 357,
+      "gg2_canonical_genera": 491,
+      "canonical_jaccard": 0.3229,
+      "jaccard_gain_from_harmonization": 0.1486
+    }
+  ]
+}

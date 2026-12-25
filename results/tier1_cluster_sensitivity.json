@@ -1,0 +1,39 @@
+{
+  "tier1_total_samples": 8783,
+  "tier1_unique_bioprojects": 407,
+  "tier1_median_samples_per_bioproject": 10.0,
+  "tier1_max_samples_per_bioproject": 645,
+  "tier1_top10_bioproject_share_pct": 28.85,
+  "tier1_bioproject_equal_weighted": {
+    "mean_mixs12_valid_pct": 57.91,
+    "by_field_valid_pct": {
+      "collection_date": 89.71,
+      "geo_loc_name": 89.3,
+      "lat_lon": 63.61,
+      "env_broad_scale": 55.51,
+      "env_local_scale": 57.3,
+      "env_medium": 81.13,
+      "host": 51.12,
+      "host_sex": 4.3,
+      "host_body_site": 2.95,
+      "host_status_or_disease": 0.0,
+      "instrument_platform": 100.0,
+      "library_strategy": 100.0
+    }
+  },
+  "xml_human_total_samples": 200,
+  "xml_human_unique_bioprojects": 92,
+  "xml_human_top10_bioproject_share_pct": 35.0,
+  "xml_human_bioproject_equal_weighted": {
+    "disease_pct": {
+      "canonical_mixs_xml": 2.17,
+      "non_standard_xml_or_title": 26.09,
+      "truly_absent_or_placeholder": 71.74
+    },
+    "sex_pct": {
+      "truly_absent_or_placeholder": 82.61,
+      "ena_indexed": 6.16,
+      "xml_only_unindexed": 11.23
+    }
+  }
+}

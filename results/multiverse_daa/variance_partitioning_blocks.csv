@@ -1,0 +1,209 @@
+block,bioproject,outcome,n_balanced_specs,n_balanced_core_genera,factor,factor_label,variance_pct,median_variance_pct,q25_variance_pct,q75_variance_pct,omega2_pct
+block1_core_6axis,PRJEB34168,lfc,540,21,daa_method,DAA Method (5),33.99,35.27,19.19,41.38,33.9
+block1_core_6axis,PRJEB34168,lfc,540,21,metadata_condition,Metadata (M0/M1/M2),20.97,21.28,5.19,32.47,20.93
+block1_core_6axis,PRJEB34168,lfc,540,21,reference_db,Reference DB,4.8,0.16,0.08,0.53,4.76
+block1_core_6axis,PRJEB34168,lfc,540,21,denoiser,Denoiser / OTU (3),3.84,2.3,1.02,5.04,3.8
+block1_core_6axis,PRJEB34168,lfc,540,21,qc_profile,QC Trimming (2),1.16,0.4,0.19,1.44,1.14
+block1_core_6axis,PRJEB34168,lfc,540,21,prevalence,Prevalence Filter (2),0.01,0.01,0.0,0.01,0.0
+block1_core_6axis,PRJEB34168,lfc,540,21,two_way_interactions,All 2-Way Interactions,25.85,25.14,18.29,33.77,
+block1_core_6axis,PRJEB34168,lfc,540,21,higher_order_residual,Higher-Order (>=3-Way),9.38,9.62,5.8,12.32,
+block1_core_6axis,PRJEB34168,lfc_rank,540,21,daa_method,DAA Method (5),34.86,33.16,19.78,46.92,
+block1_core_6axis,PRJEB34168,lfc_rank,540,21,metadata_condition,Metadata (M0/M1/M2),21.74,21.51,4.22,30.3,
+block1_core_6axis,PRJEB34168,lfc_rank,540,21,reference_db,Reference DB,5.05,0.21,0.13,1.65,
+block1_core_6axis,PRJEB34168,lfc_rank,540,21,denoiser,Denoiser / OTU (3),3.78,2.29,0.71,4.75,
+block1_core_6axis,PRJEB34168,lfc_rank,540,21,qc_profile,QC Trimming (2),1.03,0.45,0.09,1.71,
+block1_core_6axis,PRJEB34168,lfc_rank,540,21,prevalence,Prevalence Filter (2),0.01,0.01,0.01,0.02,
+block1_core_6axis,PRJEB34168,lfc_rank,540,21,two_way_interactions,All 2-Way Interactions,23.54,20.7,18.7,28.68,
+block1_core_6axis,PRJEB34168,lfc_rank,540,21,higher_order_residual,Higher-Order (>=3-Way),9.98,9.32,7.3,12.03,
+block1_core_6axis,PRJEB34168,neg_log10_p,540,21,daa_method,DAA Method (5),27.85,20.84,14.51,39.14,27.68
+block1_core_6axis,PRJEB34168,neg_log10_p,540,21,metadata_condition,Metadata (M0/M1/M2),13.87,7.9,2.11,24.18,13.78
+block1_core_6axis,PRJEB34168,neg_log10_p,540,21,reference_db,Reference DB,3.25,0.18,0.08,0.54,3.18
+block1_core_6axis,PRJEB34168,neg_log10_p,540,21,denoiser,Denoiser / OTU (3),3.21,1.65,0.99,5.04,3.12
+block1_core_6axis,PRJEB34168,neg_log10_p,540,21,qc_profile,QC Trimming (2),0.61,0.33,0.1,0.78,0.57
+block1_core_6axis,PRJEB34168,neg_log10_p,540,21,prevalence,Prevalence Filter (2),0.03,0.01,0.0,0.03,0.02
+block1_core_6axis,PRJEB34168,neg_log10_p,540,21,two_way_interactions,All 2-Way Interactions,32.14,34.6,26.12,36.58,
+block1_core_6axis,PRJEB34168,neg_log10_p,540,21,higher_order_residual,Higher-Order (>=3-Way),19.04,18.01,10.91,23.02,
+block1_core_6axis,PRJEB34168,neg_log10_p_rank,540,21,daa_method,DAA Method (5),28.45,25.67,11.19,44.33,
+block1_core_6axis,PRJEB34168,neg_log10_p_rank,540,21,metadata_condition,Metadata (M0/M1/M2),14.78,8.2,1.53,23.29,
+block1_core_6axis,PRJEB34168,neg_log10_p_rank,540,21,reference_db,Reference DB,3.89,0.22,0.1,1.09,
+block1_core_6axis,PRJEB34168,neg_log10_p_rank,540,21,denoiser,Denoiser / OTU (3),2.91,1.97,1.28,3.65,
+block1_core_6axis,PRJEB34168,neg_log10_p_rank,540,21,qc_profile,QC Trimming (2),0.51,0.33,0.15,0.63,
+block1_core_6axis,PRJEB34168,neg_log10_p_rank,540,21,prevalence,Prevalence Filter (2),0.02,0.01,0.0,0.03,
+block1_core_6axis,PRJEB34168,neg_log10_p_rank,540,21,two_way_interactions,All 2-Way Interactions,29.7,29.49,25.27,34.98,
+block1_core_6axis,PRJEB34168,neg_log10_p_rank,540,21,higher_order_residual,Higher-Order (>=3-Way),19.73,17.39,11.25,24.01,
+block1_core_6axis,PRJEB34168,z_lfc,540,21,daa_method,DAA Method (5),35.44,37.1,11.59,50.11,35.36
+block1_core_6axis,PRJEB34168,z_lfc,540,21,metadata_condition,Metadata (M0/M1/M2),20.66,17.98,4.93,28.15,20.63
+block1_core_6axis,PRJEB34168,z_lfc,540,21,reference_db,Reference DB,4.49,0.54,0.24,1.26,4.45
+block1_core_6axis,PRJEB34168,z_lfc,540,21,denoiser,Denoiser / OTU (3),4.86,1.94,1.12,5.74,4.83
+block1_core_6axis,PRJEB34168,z_lfc,540,21,qc_profile,QC Trimming (2),1.19,0.44,0.12,1.23,1.17
+block1_core_6axis,PRJEB34168,z_lfc,540,21,prevalence,Prevalence Filter (2),0.23,0.18,0.05,0.35,0.21
+block1_core_6axis,PRJEB34168,z_lfc,540,21,two_way_interactions,All 2-Way Interactions,25.35,23.33,17.81,31.76,
+block1_core_6axis,PRJEB34168,z_lfc,540,21,higher_order_residual,Higher-Order (>=3-Way),7.78,6.81,4.95,9.54,
+block1_core_6axis,PRJEB34168,z_lfc_rank,540,21,daa_method,DAA Method (5),35.57,32.68,15.42,47.79,
+block1_core_6axis,PRJEB34168,z_lfc_rank,540,21,metadata_condition,Metadata (M0/M1/M2),19.49,17.35,4.4,28.69,
+block1_core_6axis,PRJEB34168,z_lfc_rank,540,21,reference_db,Reference DB,5.22,1.44,0.68,1.7,
+block1_core_6axis,PRJEB34168,z_lfc_rank,540,21,denoiser,Denoiser / OTU (3),5.21,2.05,0.56,5.83,
+block1_core_6axis,PRJEB34168,z_lfc_rank,540,21,qc_profile,QC Trimming (2),1.03,0.35,0.16,1.21,
+block1_core_6axis,PRJEB34168,z_lfc_rank,540,21,prevalence,Prevalence Filter (2),0.45,0.32,0.19,0.73,
+block1_core_6axis,PRJEB34168,z_lfc_rank,540,21,two_way_interactions,All 2-Way Interactions,25.22,24.03,16.88,32.69,
+block1_core_6axis,PRJEB34168,z_lfc_rank,540,21,higher_order_residual,Higher-Order (>=3-Way),7.82,6.87,5.81,8.74,
+block2_4db_legacy,PRJEB34168,lfc,360,16,daa_method,DAA Method (5),32.69,32.68,25.25,36.63,32.56
+block2_4db_legacy,PRJEB34168,lfc,360,16,metadata_condition,Metadata (M0/M1/M2),12.7,6.59,3.22,25.16,12.64
+block2_4db_legacy,PRJEB34168,lfc,360,16,reference_db,Reference DB,7.45,0.75,0.45,7.07,7.36
+block2_4db_legacy,PRJEB34168,lfc,360,16,denoiser,Denoiser / OTU (3),10.4,4.57,1.77,13.49,10.33
+block2_4db_legacy,PRJEB34168,lfc,360,16,prevalence,Prevalence Filter (2),0.0,0.0,0.0,0.0,0.0
+block2_4db_legacy,PRJEB34168,lfc,360,16,two_way_interactions,All 2-Way Interactions,27.94,25.59,20.85,36.41,
+block2_4db_legacy,PRJEB34168,lfc,360,16,higher_order_residual,Higher-Order (>=3-Way),8.82,8.84,4.58,14.38,
+block2_4db_legacy,PRJEB34168,lfc_rank,360,16,daa_method,DAA Method (5),33.29,32.45,28.33,39.89,
+block2_4db_legacy,PRJEB34168,lfc_rank,360,16,metadata_condition,Metadata (M0/M1/M2),12.13,6.02,2.35,23.64,
+block2_4db_legacy,PRJEB34168,lfc_rank,360,16,reference_db,Reference DB,7.44,1.02,0.52,6.49,
+block2_4db_legacy,PRJEB34168,lfc_rank,360,16,denoiser,Denoiser / OTU (3),11.1,5.98,2.5,19.06,
+block2_4db_legacy,PRJEB34168,lfc_rank,360,16,prevalence,Prevalence Filter (2),0.0,0.0,0.0,0.0,
+block2_4db_legacy,PRJEB34168,lfc_rank,360,16,two_way_interactions,All 2-Way Interactions,26.4,26.24,17.71,32.33,
+block2_4db_legacy,PRJEB34168,lfc_rank,360,16,higher_order_residual,Higher-Order (>=3-Way),9.63,9.4,5.09,14.39,
+block2_4db_legacy,PRJEB34168,neg_log10_p,360,16,daa_method,DAA Method (5),26.27,22.79,17.13,37.68,25.99
+block2_4db_legacy,PRJEB34168,neg_log10_p,360,16,metadata_condition,Metadata (M0/M1/M2),9.91,5.41,1.86,16.27,9.78
+block2_4db_legacy,PRJEB34168,neg_log10_p,360,16,reference_db,Reference DB,4.8,0.94,0.42,2.12,4.61
+block2_4db_legacy,PRJEB34168,neg_log10_p,360,16,denoiser,Denoiser / OTU (3),6.62,3.93,2.16,10.72,6.48
+block2_4db_legacy,PRJEB34168,neg_log10_p,360,16,prevalence,Prevalence Filter (2),0.03,0.01,0.0,0.06,0.01
+block2_4db_legacy,PRJEB34168,neg_log10_p,360,16,two_way_interactions,All 2-Way Interactions,33.01,33.12,26.65,43.06,
+block2_4db_legacy,PRJEB34168,neg_log10_p,360,16,higher_order_residual,Higher-Order (>=3-Way),19.36,21.42,11.81,25.11,
+block2_4db_legacy,PRJEB34168,neg_log10_p_rank,360,16,daa_method,DAA Method (5),26.98,24.83,17.98,38.19,
+block2_4db_legacy,PRJEB34168,neg_log10_p_rank,360,16,metadata_condition,Metadata (M0/M1/M2),11.5,8.48,1.23,23.16,
+block2_4db_legacy,PRJEB34168,neg_log10_p_rank,360,16,reference_db,Reference DB,5.09,0.98,0.52,2.43,
+block2_4db_legacy,PRJEB34168,neg_log10_p_rank,360,16,denoiser,Denoiser / OTU (3),6.28,3.24,2.2,9.98,
+block2_4db_legacy,PRJEB34168,neg_log10_p_rank,360,16,prevalence,Prevalence Filter (2),0.02,0.01,0.0,0.03,
+block2_4db_legacy,PRJEB34168,neg_log10_p_rank,360,16,two_way_interactions,All 2-Way Interactions,31.23,32.36,24.14,39.68,
+block2_4db_legacy,PRJEB34168,neg_log10_p_rank,360,16,higher_order_residual,Higher-Order (>=3-Way),18.91,16.62,11.48,25.73,
+block3_version_isolation,PRJEB34168,lfc,180,61,daa_method,DAA Method (5),31.85,32.4,17.08,41.27,31.66
+block3_version_isolation,PRJEB34168,lfc,180,61,metadata_condition,Metadata (M0/M1/M2),15.82,7.41,2.43,25.2,15.72
+block3_version_isolation,PRJEB34168,lfc,180,61,denoiser,Denoiser / OTU (3),16.93,14.1,3.44,22.79,16.84
+block3_version_isolation,PRJEB34168,lfc,180,61,env_tag,QIIME 2 Version (2),0.0,0.0,0.0,0.0,0.0
+block3_version_isolation,PRJEB34168,lfc,180,61,prevalence,Prevalence Filter (2),0.01,0.0,0.0,0.01,0.0
+block3_version_isolation,PRJEB34168,lfc,180,61,two_way_interactions,All 2-Way Interactions,29.74,28.21,20.5,36.62,
+block3_version_isolation,PRJEB34168,lfc,180,61,higher_order_residual,Higher-Order (>=3-Way),5.66,4.23,2.48,6.78,
+block3_version_isolation,PRJEB34168,lfc_rank,180,61,daa_method,DAA Method (5),31.32,31.72,15.16,42.31,
+block3_version_isolation,PRJEB34168,lfc_rank,180,61,metadata_condition,Metadata (M0/M1/M2),17.22,8.89,4.66,27.55,
+block3_version_isolation,PRJEB34168,lfc_rank,180,61,denoiser,Denoiser / OTU (3),17.53,14.95,4.81,26.73,
+block3_version_isolation,PRJEB34168,lfc_rank,180,61,env_tag,QIIME 2 Version (2),0.0,0.0,0.0,0.0,
+block3_version_isolation,PRJEB34168,lfc_rank,180,61,prevalence,Prevalence Filter (2),0.03,0.01,0.0,0.03,
+block3_version_isolation,PRJEB34168,lfc_rank,180,61,two_way_interactions,All 2-Way Interactions,28.58,26.27,21.26,34.57,
+block3_version_isolation,PRJEB34168,lfc_rank,180,61,higher_order_residual,Higher-Order (>=3-Way),5.33,4.36,2.6,6.6,
+block3_version_isolation,PRJEB34168,neg_log10_p,180,61,daa_method,DAA Method (5),24.94,21.49,13.83,35.56,24.56
+block3_version_isolation,PRJEB34168,neg_log10_p,180,61,metadata_condition,Metadata (M0/M1/M2),13.72,10.96,3.48,18.69,13.53
+block3_version_isolation,PRJEB34168,neg_log10_p,180,61,denoiser,Denoiser / OTU (3),10.71,8.08,3.26,14.46,10.53
+block3_version_isolation,PRJEB34168,neg_log10_p,180,61,env_tag,QIIME 2 Version (2),0.0,0.0,0.0,0.0,0.0
+block3_version_isolation,PRJEB34168,neg_log10_p,180,61,prevalence,Prevalence Filter (2),0.06,0.03,0.01,0.11,0.02
+block3_version_isolation,PRJEB34168,neg_log10_p,180,61,two_way_interactions,All 2-Way Interactions,38.68,39.19,29.68,48.59,
+block3_version_isolation,PRJEB34168,neg_log10_p,180,61,higher_order_residual,Higher-Order (>=3-Way),11.88,10.07,5.84,17.56,
+block3_version_isolation,PRJEB34168,neg_log10_p_rank,180,61,daa_method,DAA Method (5),25.67,21.8,11.43,36.1,
+block3_version_isolation,PRJEB34168,neg_log10_p_rank,180,61,metadata_condition,Metadata (M0/M1/M2),16.56,10.88,3.14,24.45,
+block3_version_isolation,PRJEB34168,neg_log10_p_rank,180,61,denoiser,Denoiser / OTU (3),11.67,8.18,3.3,18.08,
+block3_version_isolation,PRJEB34168,neg_log10_p_rank,180,61,env_tag,QIIME 2 Version (2),0.0,0.0,0.0,0.0,
+block3_version_isolation,PRJEB34168,neg_log10_p_rank,180,61,prevalence,Prevalence Filter (2),0.06,0.03,0.01,0.08,
+block3_version_isolation,PRJEB34168,neg_log10_p_rank,180,61,two_way_interactions,All 2-Way Interactions,34.43,33.17,22.97,45.14,
+block3_version_isolation,PRJEB34168,neg_log10_p_rank,180,61,higher_order_residual,Higher-Order (>=3-Way),11.6,8.78,5.71,14.59,
+block1_core_6axis,PRJNA642975,lfc,540,33,daa_method,DAA Method (5),19.51,16.67,9.82,22.68,19.48
+block1_core_6axis,PRJNA642975,lfc,540,33,metadata_condition,Metadata (M0/M1/M2),43.72,52.51,13.46,65.66,43.7
+block1_core_6axis,PRJNA642975,lfc,540,33,reference_db,Reference DB,6.92,0.02,0.0,6.38,6.91
+block1_core_6axis,PRJNA642975,lfc,540,33,denoiser,Denoiser / OTU (3),4.48,2.36,0.61,6.63,4.47
+block1_core_6axis,PRJNA642975,lfc,540,33,qc_profile,QC Trimming (2),0.16,0.04,0.01,0.11,0.15
+block1_core_6axis,PRJNA642975,lfc,540,33,prevalence,Prevalence Filter (2),0.08,0.06,0.04,0.09,0.08
+block1_core_6axis,PRJNA642975,lfc,540,33,two_way_interactions,All 2-Way Interactions,21.2,17.4,12.38,28.65,
+block1_core_6axis,PRJNA642975,lfc,540,33,higher_order_residual,Higher-Order (>=3-Way),3.92,3.36,1.99,5.81,
+block1_core_6axis,PRJNA642975,lfc_rank,540,33,daa_method,DAA Method (5),19.48,14.51,12.38,22.01,
+block1_core_6axis,PRJNA642975,lfc_rank,540,33,metadata_condition,Metadata (M0/M1/M2),43.41,60.45,12.07,66.72,
+block1_core_6axis,PRJNA642975,lfc_rank,540,33,reference_db,Reference DB,6.4,0.04,0.01,4.7,
+block1_core_6axis,PRJNA642975,lfc_rank,540,33,denoiser,Denoiser / OTU (3),4.19,2.57,1.3,5.65,
+block1_core_6axis,PRJNA642975,lfc_rank,540,33,qc_profile,QC Trimming (2),0.19,0.04,0.01,0.22,
+block1_core_6axis,PRJNA642975,lfc_rank,540,33,prevalence,Prevalence Filter (2),0.07,0.05,0.04,0.07,
+block1_core_6axis,PRJNA642975,lfc_rank,540,33,two_way_interactions,All 2-Way Interactions,21.47,18.26,14.73,26.78,
+block1_core_6axis,PRJNA642975,lfc_rank,540,33,higher_order_residual,Higher-Order (>=3-Way),4.79,4.21,2.73,6.13,
+block1_core_6axis,PRJNA642975,neg_log10_p,540,33,daa_method,DAA Method (5),19.72,17.07,13.52,25.76,19.62
+block1_core_6axis,PRJNA642975,neg_log10_p,540,33,metadata_condition,Metadata (M0/M1/M2),33.36,33.47,18.23,48.04,33.31
+block1_core_6axis,PRJNA642975,neg_log10_p,540,33,reference_db,Reference DB,1.88,0.04,0.01,0.94,1.85
+block1_core_6axis,PRJNA642975,neg_log10_p,540,33,denoiser,Denoiser / OTU (3),4.7,1.69,0.45,6.36,4.66
+block1_core_6axis,PRJNA642975,neg_log10_p,540,33,qc_profile,QC Trimming (2),0.08,0.04,0.01,0.08,0.06
+block1_core_6axis,PRJNA642975,neg_log10_p,540,33,prevalence,Prevalence Filter (2),0.21,0.12,0.06,0.29,0.18
+block1_core_6axis,PRJNA642975,neg_log10_p,540,33,two_way_interactions,All 2-Way Interactions,29.79,29.93,20.12,38.54,
+block1_core_6axis,PRJNA642975,neg_log10_p,540,33,higher_order_residual,Higher-Order (>=3-Way),10.27,6.76,4.39,11.22,
+block1_core_6axis,PRJNA642975,neg_log10_p_rank,540,33,daa_method,DAA Method (5),17.41,13.72,10.69,20.88,
+block1_core_6axis,PRJNA642975,neg_log10_p_rank,540,33,metadata_condition,Metadata (M0/M1/M2),40.5,40.23,26.11,58.87,
+block1_core_6axis,PRJNA642975,neg_log10_p_rank,540,33,reference_db,Reference DB,1.7,0.02,0.01,0.93,
+block1_core_6axis,PRJNA642975,neg_log10_p_rank,540,33,denoiser,Denoiser / OTU (3),4.74,1.9,0.57,7.1,
+block1_core_6axis,PRJNA642975,neg_log10_p_rank,540,33,qc_profile,QC Trimming (2),0.12,0.04,0.01,0.1,
+block1_core_6axis,PRJNA642975,neg_log10_p_rank,540,33,prevalence,Prevalence Filter (2),0.08,0.05,0.02,0.09,
+block1_core_6axis,PRJNA642975,neg_log10_p_rank,540,33,two_way_interactions,All 2-Way Interactions,25.15,19.6,16.03,33.75,
+block1_core_6axis,PRJNA642975,neg_log10_p_rank,540,33,higher_order_residual,Higher-Order (>=3-Way),10.31,7.08,4.61,16.76,
+block1_core_6axis,PRJNA642975,z_lfc,540,33,daa_method,DAA Method (5),8.49,5.78,1.57,14.24,8.45
+block1_core_6axis,PRJNA642975,z_lfc,540,33,metadata_condition,Metadata (M0/M1/M2),46.3,43.57,25.43,70.37,46.27
+block1_core_6axis,PRJNA642975,z_lfc,540,33,reference_db,Reference DB,5.62,0.09,0.03,2.87,5.6
+block1_core_6axis,PRJNA642975,z_lfc,540,33,denoiser,Denoiser / OTU (3),12.86,4.95,1.76,23.38,12.84
+block1_core_6axis,PRJNA642975,z_lfc,540,33,qc_profile,QC Trimming (2),0.09,0.02,0.0,0.08,0.09
+block1_core_6axis,PRJNA642975,z_lfc,540,33,prevalence,Prevalence Filter (2),0.25,0.2,0.03,0.36,0.24
+block1_core_6axis,PRJNA642975,z_lfc,540,33,two_way_interactions,All 2-Way Interactions,21.82,19.89,15.35,27.25,
+block1_core_6axis,PRJNA642975,z_lfc,540,33,higher_order_residual,Higher-Order (>=3-Way),4.58,3.48,2.02,6.46,
+block1_core_6axis,PRJNA642975,z_lfc_rank,540,33,daa_method,DAA Method (5),10.32,7.18,3.07,13.71,
+block1_core_6axis,PRJNA642975,z_lfc_rank,540,33,metadata_condition,Metadata (M0/M1/M2),42.66,44.15,24.02,66.67,
+block1_core_6axis,PRJNA642975,z_lfc_rank,540,33,reference_db,Reference DB,5.9,0.14,0.04,3.96,
+block1_core_6axis,PRJNA642975,z_lfc_rank,540,33,denoiser,Denoiser / OTU (3),13.7,7.38,3.43,22.23,
+block1_core_6axis,PRJNA642975,z_lfc_rank,540,33,qc_profile,QC Trimming (2),0.2,0.03,0.0,0.11,
+block1_core_6axis,PRJNA642975,z_lfc_rank,540,33,prevalence,Prevalence Filter (2),0.51,0.34,0.15,0.62,
+block1_core_6axis,PRJNA642975,z_lfc_rank,540,33,two_way_interactions,All 2-Way Interactions,21.4,18.44,14.1,25.2,
+block1_core_6axis,PRJNA642975,z_lfc_rank,540,33,higher_order_residual,Higher-Order (>=3-Way),5.3,4.4,2.48,7.36,
+block2_4db_legacy,PRJNA642975,lfc,360,28,daa_method,DAA Method (5),19.14,15.86,9.38,23.24,19.09
+block2_4db_legacy,PRJNA642975,lfc,360,28,metadata_condition,Metadata (M0/M1/M2),44.97,52.76,24.54,70.61,44.94
+block2_4db_legacy,PRJNA642975,lfc,360,28,reference_db,Reference DB,7.74,0.51,0.09,7.82,7.71
+block2_4db_legacy,PRJNA642975,lfc,360,28,denoiser,Denoiser / OTU (3),3.62,2.15,0.68,4.81,3.6
+block2_4db_legacy,PRJNA642975,lfc,360,28,prevalence,Prevalence Filter (2),0.1,0.06,0.04,0.11,0.09
+block2_4db_legacy,PRJNA642975,lfc,360,28,two_way_interactions,All 2-Way Interactions,20.8,17.52,12.3,27.31,
+block2_4db_legacy,PRJNA642975,lfc,360,28,higher_order_residual,Higher-Order (>=3-Way),3.62,3.25,1.84,5.06,
+block2_4db_legacy,PRJNA642975,lfc_rank,360,28,daa_method,DAA Method (5),18.5,13.37,12.04,20.05,
+block2_4db_legacy,PRJNA642975,lfc_rank,360,28,metadata_condition,Metadata (M0/M1/M2),44.73,56.34,26.05,66.65,
+block2_4db_legacy,PRJNA642975,lfc_rank,360,28,reference_db,Reference DB,6.94,0.55,0.13,5.45,
+block2_4db_legacy,PRJNA642975,lfc_rank,360,28,denoiser,Denoiser / OTU (3),3.91,1.87,1.3,5.93,
+block2_4db_legacy,PRJNA642975,lfc_rank,360,28,prevalence,Prevalence Filter (2),0.08,0.05,0.03,0.09,
+block2_4db_legacy,PRJNA642975,lfc_rank,360,28,two_way_interactions,All 2-Way Interactions,21.37,18.0,15.72,26.37,
+block2_4db_legacy,PRJNA642975,lfc_rank,360,28,higher_order_residual,Higher-Order (>=3-Way),4.47,3.82,2.94,6.86,
+block2_4db_legacy,PRJNA642975,neg_log10_p,360,28,daa_method,DAA Method (5),19.37,15.09,13.53,26.04,19.24
+block2_4db_legacy,PRJNA642975,neg_log10_p,360,28,metadata_condition,Metadata (M0/M1/M2),34.49,31.88,19.94,48.64,34.42
+block2_4db_legacy,PRJNA642975,neg_log10_p,360,28,reference_db,Reference DB,4.23,0.35,0.11,5.47,4.14
+block2_4db_legacy,PRJNA642975,neg_log10_p,360,28,denoiser,Denoiser / OTU (3),3.79,0.66,0.22,5.43,3.73
+block2_4db_legacy,PRJNA642975,neg_log10_p,360,28,prevalence,Prevalence Filter (2),0.22,0.13,0.06,0.4,0.19
+block2_4db_legacy,PRJNA642975,neg_log10_p,360,28,two_way_interactions,All 2-Way Interactions,28.87,30.15,21.98,36.48,
+block2_4db_legacy,PRJNA642975,neg_log10_p,360,28,higher_order_residual,Higher-Order (>=3-Way),9.03,7.23,4.21,9.86,
+block2_4db_legacy,PRJNA642975,neg_log10_p_rank,360,28,daa_method,DAA Method (5),16.9,13.2,10.25,23.63,
+block2_4db_legacy,PRJNA642975,neg_log10_p_rank,360,28,metadata_condition,Metadata (M0/M1/M2),41.47,40.19,29.45,59.81,
+block2_4db_legacy,PRJNA642975,neg_log10_p_rank,360,28,reference_db,Reference DB,4.23,0.42,0.13,3.16,
+block2_4db_legacy,PRJNA642975,neg_log10_p_rank,360,28,denoiser,Denoiser / OTU (3),3.87,0.95,0.44,5.82,
+block2_4db_legacy,PRJNA642975,neg_log10_p_rank,360,28,prevalence,Prevalence Filter (2),0.09,0.05,0.02,0.11,
+block2_4db_legacy,PRJNA642975,neg_log10_p_rank,360,28,two_way_interactions,All 2-Way Interactions,25.05,22.84,16.9,32.15,
+block2_4db_legacy,PRJNA642975,neg_log10_p_rank,360,28,higher_order_residual,Higher-Order (>=3-Way),8.4,5.9,4.29,10.31,
+block3_version_isolation,PRJNA642975,lfc,180,85,daa_method,DAA Method (5),20.17,18.41,12.21,24.21,20.06
+block3_version_isolation,PRJNA642975,lfc,180,85,metadata_condition,Metadata (M0/M1/M2),45.2,50.08,23.17,66.25,45.15
+block3_version_isolation,PRJNA642975,lfc,180,85,denoiser,Denoiser / OTU (3),7.68,3.32,1.13,12.47,7.63
+block3_version_isolation,PRJNA642975,lfc,180,85,env_tag,QIIME 2 Version (2),0.0,0.0,0.0,0.0,0.0
+block3_version_isolation,PRJNA642975,lfc,180,85,prevalence,Prevalence Filter (2),0.07,0.05,0.03,0.08,0.04
+block3_version_isolation,PRJNA642975,lfc,180,85,two_way_interactions,All 2-Way Interactions,23.46,23.04,15.35,30.48,
+block3_version_isolation,PRJNA642975,lfc,180,85,higher_order_residual,Higher-Order (>=3-Way),3.42,2.44,1.65,3.56,
+block3_version_isolation,PRJNA642975,lfc_rank,180,85,daa_method,DAA Method (5),19.01,15.53,12.6,20.1,
+block3_version_isolation,PRJNA642975,lfc_rank,180,85,metadata_condition,Metadata (M0/M1/M2),44.9,54.96,22.56,66.68,
+block3_version_isolation,PRJNA642975,lfc_rank,180,85,denoiser,Denoiser / OTU (3),7.71,3.8,1.53,10.69,
+block3_version_isolation,PRJNA642975,lfc_rank,180,85,env_tag,QIIME 2 Version (2),0.0,0.0,0.0,0.0,
+block3_version_isolation,PRJNA642975,lfc_rank,180,85,prevalence,Prevalence Filter (2),0.06,0.05,0.03,0.07,
+block3_version_isolation,PRJNA642975,lfc_rank,180,85,two_way_interactions,All 2-Way Interactions,24.68,22.58,16.64,29.32,
+block3_version_isolation,PRJNA642975,lfc_rank,180,85,higher_order_residual,Higher-Order (>=3-Way),3.63,2.72,1.83,4.36,
+block3_version_isolation,PRJNA642975,neg_log10_p,180,85,daa_method,DAA Method (5),20.24,19.22,12.92,24.85,19.96
+block3_version_isolation,PRJNA642975,neg_log10_p,180,85,metadata_condition,Metadata (M0/M1/M2),31.82,26.2,11.84,49.29,31.68
+block3_version_isolation,PRJNA642975,neg_log10_p,180,85,denoiser,Denoiser / OTU (3),7.86,3.68,1.07,10.62,7.73
+block3_version_isolation,PRJNA642975,neg_log10_p,180,85,env_tag,QIIME 2 Version (2),0.0,0.0,0.0,0.0,0.0
+block3_version_isolation,PRJNA642975,neg_log10_p,180,85,prevalence,Prevalence Filter (2),0.23,0.16,0.06,0.33,0.17
+block3_version_isolation,PRJNA642975,neg_log10_p,180,85,two_way_interactions,All 2-Way Interactions,31.22,30.41,22.54,37.76,
+block3_version_isolation,PRJNA642975,neg_log10_p,180,85,higher_order_residual,Higher-Order (>=3-Way),8.64,7.36,4.44,10.75,
+block3_version_isolation,PRJNA642975,neg_log10_p_rank,180,85,daa_method,DAA Method (5),17.31,14.41,10.7,21.02,
+block3_version_isolation,PRJNA642975,neg_log10_p_rank,180,85,metadata_condition,Metadata (M0/M1/M2),39.43,43.23,20.75,62.51,
+block3_version_isolation,PRJNA642975,neg_log10_p_rank,180,85,denoiser,Denoiser / OTU (3),7.47,3.91,1.22,9.49,
+block3_version_isolation,PRJNA642975,neg_log10_p_rank,180,85,env_tag,QIIME 2 Version (2),0.0,0.0,0.0,0.0,
+block3_version_isolation,PRJNA642975,neg_log10_p_rank,180,85,prevalence,Prevalence Filter (2),0.09,0.06,0.03,0.12,
+block3_version_isolation,PRJNA642975,neg_log10_p_rank,180,85,two_way_interactions,All 2-Way Interactions,27.47,24.93,17.74,35.85,
+block3_version_isolation,PRJNA642975,neg_log10_p_rank,180,85,higher_order_residual,Higher-Order (>=3-Way),8.22,6.54,3.71,11.03,

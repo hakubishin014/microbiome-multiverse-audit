@@ -1,0 +1,28 @@
+{
+  "PRJEB34168": {
+    "bioproject": "PRJEB34168",
+    "total_samples": 65,
+    "m0_valid_host_disease_count": 0,
+    "m1_recovered_group_counts": {
+      "Healthy": 39,
+      "MS": 26
+    },
+    "m2_complete_case_count": 52,
+    "m2_complete_case_dropout_count": 13,
+    "m2_complete_case_dropout_pct": 20.0,
+    "median_bmi_for_imputation": 27.3
+  },
+  "PRJNA642975": {
+    "bioproject": "PRJNA642975",
+    "total_samples": 86,
+    "m0_valid_host_disease_count": 0,
+    "m1_recovered_group_counts": {
+      "ASD": 45,
+      "NT": 41
+    },
+    "m2_complete_case_count": 86,
+    "m2_complete_case_dropout_count": 0,
+    "m2_complete_case_dropout_pct": 0.0,
+    "median_bmi_for_imputation": null
+  }
+}

@@ -1,0 +1,37 @@
+# OS & Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local micromamba / conda environments
+.micromamba/
+.bioinfo_mamba/
+
+# Re-downloadable raw sequencing FASTQs, QIIME 2 artifacts & V4 classifiers
+data/raw_fastq/
+data/qiime2_work/
+data/tier1_metadata/tier1_samples.jsonl
+data/tier1_metadata/tier1_samples.tsv
+refs/*.qza
+refs/raw_db/
+
+# Large primary matrices & execution caches (archived permanently on Zenodo: 10.5281/zenodo.25087010)
+results/primary_tables/PRJEB34168/
+results/primary_tables/PRJNA642975/
+results/multiverse_daa/unit_cache/
+results/sensitivity_experiments/cache/
+
+# LaTeX compilation intermediates & logs
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lob
+*.log
+*.out
+*.synctex.gz
+
+# Non-destructive release staging directory
+release_staging/
